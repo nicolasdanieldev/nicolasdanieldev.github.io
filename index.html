@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfólio de Nicolas Daniel Santos, estudante de ADS no IFSP Campinas. Desenvolvimento de software, segurança da informação e IA.">
-<meta name="theme-color" content="#0d1215">
-<title>Nicolas Daniel Santos | Portfólio</title>
-<link rel="stylesheet" href="./styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nicolas Daniel Santos — desenvolvimento de software, cibersegurança e pesquisa em IA. Projetos, formação e contato. Campinas, SP.">
+  <meta name="theme-color" content="#0e0e0e">
+  <title>Nicolas Daniel Santos — Software, Segurança & IA</title>
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="top"><div class="wrap nav"><a class="wordmark" href="#inicio" aria-label="Nicolas Daniel, início">ND<span>.</span></a><nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></div></header>
-<main id="conteudo">
-<section class="hero wrap" id="inicio" aria-labelledby="nome">
-<div class="hero-copy">
-<p class="eyebrow"><span class="dot"></span> CAMPINAS, SP · PORTFÓLIO</p>
-<h1 id="nome">Nicolas<br>Daniel Santos<span>.</span></h1>
-<p class="intro">Estudante de ADS no IFSP Campinas. Desenvolvo aplicações web e ferramentas de gestão, com interesse em segurança da informação e IA aplicada.</p>
-<div class="actions"><a class="button primary" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/nicolasdanieldev">GitHub <span aria-hidden="true">↗</span></a></div>
-</div>
-<aside class="profile" aria-label="Perfil técnico"><p class="file"><span></span> PERFIL TÉCNICO</p><dl><div><dt>01 / Formação</dt><dd>ADS · IFSP Campinas</dd></div><div><dt>02 / Certificação</dt><dd>AWS Cloud Practitioner</dd></div><div><dt>03 / Interesses</dt><dd>Software, segurança e IA</dd></div></dl></aside>
-</section>
-<section class="section wrap" id="projetos" aria-labelledby="titulo-projetos">
-<p class="eyebrow">01 / PROJETOS</p><h2 id="titulo-projetos">Projetos em destaque</h2>
-<div class="grid">
-<article class="card"><p class="type">01 / FULL STACK · EM EQUIPE</p><h3>SalonTech 2.0</h3><p>Sistema de gestão de salões que centraliza clientes, serviços e finanças e evita agendamentos sobrepostos para o mesmo profissional.</p><ul class="chips" aria-label="Tecnologias"><li>Node.js</li><li>Express</li><li>EJS</li><li>PostgreSQL</li></ul><a href="https://github.com/nicolasdanieldev/SalonTech2">Ver código <span aria-hidden="true">↗</span></a></article>
-<article class="card"><p class="type">02 / DESKTOP · ACADÊMICO</p><h3>CyberDesk</h3><p>Aplicação desktop para cadastrar, consultar e acompanhar ativos de TI. Usa MySQL para armazenar os registros.</p><ul class="chips" aria-label="Tecnologias"><li>C#</li><li>Windows Forms</li><li>MySQL</li></ul></article>
-<article class="card"><p class="type">03 / WEB · FINANÇAS</p><h3>TechFinance</h3><p>Painel financeiro para organizar gastos, acompanhar o saldo e visualizar metas.</p><ul class="chips" aria-label="Tecnologias"><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li></ul><a href="https://tech-finances-v2.onrender.com/">Abrir projeto <span aria-hidden="true">↗</span></a></article>
-</div>
-</section>
-<section class="section wrap about" id="sobre" aria-labelledby="titulo-sobre"><div><p class="eyebrow">02 / SOBRE</p><h2 id="titulo-sobre">De Campinas para a tecnologia</h2></div><div><p>Curso Análise e Desenvolvimento de Sistemas no IFSP Campinas e tenho formação técnica em informática. Nos meus projetos, já trabalhei com aplicações web, bancos de dados relacionais e interfaces desktop.</p><p>Tenho certificação AWS Certified Cloud Practitioner e me interesso por segurança no desenvolvimento de software e pelo uso de modelos de linguagem em aplicações.</p></div></section>
-<section class="section wrap contact" id="contato" aria-labelledby="titulo-contato"><p class="eyebrow">03 / CONTATO</p><h2 id="titulo-contato">Vamos conversar?</h2><p>Estou buscando oportunidades de estágio em tecnologia.</p><a class="button primary" href="https://github.com/nicolasdanieldev">Meu perfil no GitHub <span aria-hidden="true">↗</span></a></section>
-</main>
-<footer class="wrap foot"><span>Nicolas Daniel Santos · Campinas, SP</span><a href="#inicio">Voltar ao início ↑</a></footer>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header"><div class="container navigation">
+    <a class="wordmark" href="#inicio" aria-label="Nicolas Daniel, início">nd<span aria-hidden="true">.</span></a>
+    <nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#stack">Stack</a><a href="#contato">Contato</a></nav>
+    <button class="theme-button" id="theme-toggle" type="button" aria-label="Ativar modo claro" hidden><span aria-hidden="true">◐</span> <span id="theme-label">Claro</span></button>
+  </div></header>
+  <main id="conteudo" class="container">
+    <section class="hero" id="inicio" aria-labelledby="nome">
+      <div class="hero-top mono"><span>PORTFÓLIO / 2026</span><span>CAMPINAS, SP · BRASIL</span></div>
+      <div class="hero-grid"><div><p class="overline">Desenvolvimento de software</p><h1 id="nome">Nicolas<br>Daniel Santos<span>.</span></h1></div>
+      <div class="hero-summary"><p class="intro">Desenvolvo aplicações web e sistemas de gestão.<br>Estudo segurança de software e modelos de linguagem na iniciação científica.</p><p class="status"><span aria-hidden="true"></span>Disponível para estágio</p><div class="social"><a class="link" href="https://github.com/nicolasdanieldev">GitHub <span aria-hidden="true">↗</span></a><a class="link" href="https://www.linkedin.com/in/nicolasdanielsantos/">LinkedIn <span aria-hidden="true">↗</span></a><a class="link" href="mailto:nicolas.d.daniell@gmail.com">E-mail <span aria-hidden="true">↗</span></a></div></div></div>
+      <div class="hero-bottom mono"><span>ADS / IFSP CAMPINAS</span><span>SOFTWARE · CIBERSEGURANÇA · IA</span><a class="link" href="#projetos">Ver trabalho <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section class="section" id="projetos" aria-labelledby="projects-heading">
+      <div class="section-heading"><p class="label">01 / PROJETOS</p><div><h2 id="projects-heading">Código com contexto.</h2><p>O problema, minha participação e as decisões técnicas.</p></div><span class="mono count">03 SELECIONADOS</span></div>
+      <div class="projects">
+        <article class="project"><div class="project-index mono">01 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">SalonTech2 <span>EM EQUIPE</span></div><h3>SalonTech 2.0</h3><p class="problem">Centralizar a operação de um salão e evitar conflitos nos agendamentos.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Participação no desenvolvimento do sistema web de gestão, integrando o trabalho de interface, aplicação e banco de dados no projeto acadêmico.</p></div><ul class="tags" aria-label="Tecnologias do SalonTech"><li>Node.js</li><li>Express</li><li>EJS</li><li>PostgreSQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>Renderização no servidor, autenticação por sessão e regras de integridade para os agendamentos.</p><a class="link" href="https://github.com/nicolasdanieldev/SalonTech2" aria-label="Código do SalonTech">Código <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project"><div class="project-index mono">02 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">CyberDesk <span>ACADÊMICO</span></div><h3>CyberDesk</h3><p class="problem">Relacionar incidentes de segurança aos ativos de TI e acompanhar suas prioridades.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Desenvolvimento da aplicação desktop, com cadastros, cálculo de risco e histórico de incidentes integrado ao MySQL.</p></div><ul class="tags" aria-label="Tecnologias do CyberDesk"><li>C#</li><li>.NET</li><li>Windows Forms</li><li>MySQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>Separação em camadas, consultas parametrizadas e transações para registrar mudanças de status.</p><a class="link" href="https://github.com/nicolasdanieldev/CyberDesk" aria-label="Código do CyberDesk">Código <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project"><div class="project-index mono">03 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">tech-finances-v2 <span>FULL STACK</span></div><h3>TechFinances V2</h3><p class="problem">Organizar finanças pessoais com persistência e acesso separado por usuário.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Evolução de um MVP com armazenamento local para uma aplicação com API, autenticação, banco relacional e exportação de relatórios.</p></div><ul class="tags" aria-label="Tecnologias do TechFinances"><li>JavaScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>JWT, autenticação em dois fatores opcional e isolamento dos lançamentos por conta.</p><div class="project-links"><a class="link" href="https://github.com/nicolasdanieldev/tech-finances-v2" aria-label="Código do TechFinances">Código <span aria-hidden="true">↗</span></a><a class="link" href="https://tech-finances-v2.onrender.com/" aria-label="Demonstração do TechFinances">Demo <span aria-hidden="true">↗</span></a></div></div></article>
+      </div><div class="all-projects"><a class="link" href="https://github.com/nicolasdanieldev?tab=repositories">Todos os repositórios <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="section split" id="trajetoria" aria-labelledby="experience-heading"><div><p class="label">02 / TRAJETÓRIA</p><h2 id="experience-heading">Experiência<br>& formação.</h2><p class="section-note">Aprendizado aplicado em projetos acadêmicos e pesquisa.</p></div><div class="timeline">
+      <article><p class="date mono">EM ANDAMENTO</p><div><p class="label">PESQUISA</p><h3>Iniciação científica · IA</h3><p>Estudos em Python e LLMs, com interesse nos riscos de segurança e no uso de IA no desenvolvimento de software.</p></div></article>
+      <article><p class="date mono">CONCLUSÃO<br>PREVISTA / 2027</p><div><p class="label">IFSP · CÂMPUS CAMPINAS</p><h3>Análise e Desenvolvimento de Sistemas</h3><p>Graduação tecnológica com projetos em desenvolvimento web, programação orientada a objetos e bancos de dados.</p></div></article>
+      <article><p class="date mono">2026</p><div><p class="label">CERTIFICAÇÃO</p><h3>AWS Certified Cloud Practitioner</h3><p>Fundamentos de serviços, segurança e infraestrutura em nuvem AWS.</p></div></article>
+      <article><p class="date mono">2021</p><div><p class="label">MICROCAMP</p><h3>Formação técnica em Informática</h3><p>Base de formação em informática, anterior à graduação em ADS.</p></div></article>
+    </div></section>
+    <section class="section split" id="stack" aria-labelledby="stack-heading"><div><p class="label">03 / STACK TÉCNICA</p><h2 id="stack-heading">Ferramentas<br>por função.</h2><p class="section-note">Tecnologias utilizadas em projetos e estudos.</p></div><dl class="stack-list"><div><dt>Linguagens</dt><dd>Python · JavaScript · C# · Java · SQL · HTML · CSS</dd></div><div><dt>Frameworks & ferramentas</dt><dd>React · Node.js · Express · FastAPI · Windows Forms · Git</dd></div><div><dt>Infraestrutura / dados</dt><dd>PostgreSQL · MySQL · Prisma · Docker · AWS · Linux</dd></div><div><dt>Pesquisa & interesses</dt><dd>LLMs · Segurança de aplicações · APIs · Cloud Security</dd></div></dl></section>
+    <section class="contact" id="contato" aria-labelledby="contact-heading"><div><p class="label">04 / CONTATO</p><h2 id="contact-heading">Uma conversa<br>sobre o próximo passo.</h2><p>Busco estágio em desenvolvimento, segurança da informação ou cloud.</p></div><div class="contact-details"><a class="email link" href="mailto:nicolas.d.daniell@gmail.com">nicolas.d.daniell@gmail.com <span aria-hidden="true">↗</span></a><div class="copy-row"><button type="button" id="copy-email" hidden>Copiar e-mail</button><span id="copy-feedback" role="status" aria-live="polite"></span></div><div class="social"><a class="link" href="https://github.com/nicolasdanieldev">GitHub <span aria-hidden="true">↗</span></a><a class="link" href="https://www.linkedin.com/in/nicolasdanielsantos/">LinkedIn <span aria-hidden="true">↗</span></a></div></div></section>
+  </main>
+  <footer class="container footer mono"><span>© <span id="year">2026</span> NICOLAS DANIEL SANTOS</span><span>CAMPINAS, BR</span><a class="link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
