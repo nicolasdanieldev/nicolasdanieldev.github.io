@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=14afbf96-763f-4c8d-9a37-72c888beb979
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0a0e14" name="theme-color"/>
+<meta content="Portfólio técnico de Nicolas Daniel Santos: desenvolvimento Full Stack, segurança aplicada, APIs, dados e soluções orientadas a problemas reais." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Nicolas Daniel Santos | Full Stack // Secure by Design" property="og:title"/>
+<meta content="Projetos, arquitetura, laboratório de segurança e competências técnicas em uma interface terminal premium." property="og:description"/>
+<meta content="https://nicoverse.netlify.app/neonforge-social-1200x630.webp" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="website" property="og:type"/>
+<meta content="https://nicoverse.netlify.app/" property="og:url"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Nicolas Daniel Santos | Full Stack &amp; Cybersecurity" name="twitter:title"/>
+<meta content="Projetos Full Stack, segurança aplicada, APIs, dados e soluções orientadas a problemas reais." name="twitter:description"/>
+<meta content="https://nicoverse.netlify.app/neonforge-social-1200x630.webp" name="twitter:image"/>
+<link href="https://nicoverse.netlify.app/" rel="canonical"/>
+<link href="https://nicoverse.netlify.app/?lang=pt" hreflang="pt-BR" rel="alternate"/>
+<link href="https://nicoverse.netlify.app/?lang=en" hreflang="en" rel="alternate"/>
+<link href="https://nicoverse.netlify.app/" hreflang="x-default" rel="alternate"/>
+<title>Nicolas Daniel Santos | Full Stack &amp; Cybersecurity</title>
+<script src="https://nicoverse.netlify.app/theme-init.js"></script>
+<link href="https://nicoverse.netlify.app/nicoverse-mark-96.webp" rel="icon" type="image/webp"/>
+<link href="https://nicoverse.netlify.app/apple-touch-icon-180.png" rel="apple-touch-icon"/>
+<link href="https://nicoverse.netlify.app/index.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- TELA DE CARREGAMENTO CYBERSECURITY -->
+<div aria-hidden="true" aria-label="Inicialização do sistema" aria-modal="true" class="cyber-loader" hidden="" id="cyber-loader" role="dialog">
+<div aria-hidden="true" class="loader-overlay-grid"></div>
+<div aria-hidden="true" class="loader-scanline"></div>
+<div class="loader-container">
+<div class="loader-header">
+<span class="loader-badge">[SYS_BOOT_v2.4]</span>
+<button aria-label="Pular animação de inicialização" class="skip-loader-btn" id="skip-loader-btn" type="button">ESC / PULAR [▶▶]</button>
+</div>
+<div class="loader-brand">
+<h1 class="loader-glitch-title" data-text="NICOVERSE // SECURITY_OS">NICOVERSE // SECURITY_OS</h1>
+<p class="loader-subtitle">FULL STACK &amp; APPLIED CYBERSECURITY</p>
+</div>
+<div aria-label="Log de inicialização do sistema" class="loader-terminal-box">
+<div class="terminal-topbar">
+<span aria-hidden="true" class="loader-dot loader-dot-red"></span>
+<span aria-hidden="true" class="loader-dot loader-dot-yellow"></span>
+<span aria-hidden="true" class="loader-dot loader-dot-green"></span>
+<span class="terminal-title">boot_sequence.sh — bash</span>
+</div>
+<div aria-live="polite" class="terminal-log-content" id="loader-log"></div>
+</div>
+<div class="loader-progress-wrap">
+<div class="progress-info">
+<span id="loader-status-text">Inicializando módulos principais...</span>
+<span id="loader-percent">0%</span>
+</div>
+<div aria-label="Progresso da inicialização" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="progress-track" role="progressbar">
+<div class="progress-fill" id="loader-bar"></div>
+</div>
+</div>
+</div>
+</div>
+<a class="skip-link" href="#main">Ir para o conteúdo principal</a>
+<header class="site-header" id="top">
+<div class="container header-shell">
+<a aria-label="NICOVERSE_OS — voltar ao início" class="brand" data-i18n-aria-label="brandHome" href="#hero">
+<img alt="" height="44" src="https://nicoverse.netlify.app/nicoverse-mark-96.webp" width="44"/>
+<span><strong>NICOVERSE_OS</strong><small>FULL_STACK // SECURITY</small></span>
+</a>
+<button aria-controls="site-menu" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle" type="button">
+<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+</button>
+<nav aria-label="Navegação principal" class="site-nav" id="site-menu">
+<a href="#projects">./projects</a>
+<a href="#lab">./security_lab</a>
+<a href="#stack">./stack</a>
+<a href="#certifications">./certs</a>
+<a href="#contact">./contact</a>
+<div aria-label="Idioma" class="language-switch" data-i18n-aria-label="languageControl" role="group">
+<button aria-label="Português" aria-pressed="true" class="language-option active" data-language="pt" type="button">
+<img alt="" class="flag-icon" src="https://nicoverse.netlify.app/assets/flags/br.png"/>
+</button>
+<button aria-label="English" aria-pressed="false" class="language-option" data-language="en" type="button">
+<img alt="" class="flag-icon" src="https://nicoverse.netlify.app/assets/flags/gb.png"/>
+</button>
+</div>
+<button aria-controls="recruiterBrief" aria-pressed="false" class="recruiter-toggle" type="button">recruiter_mode</button>
+<button aria-label="Alternar tema claro" aria-pressed="false" class="theme-toggle" type="button">light_mode</button>
+</nav>
+</div>
+</header>
+<main id="main">
+<section aria-labelledby="hero-title" class="hero section" id="hero">
+<div class="container hero-grid">
+<div class="hero-copy reveal">
+<div class="terminal-command"><span class="prompt-user">guest@nicoverse</span><span class="prompt-path">:~$</span> <span>whoami --verbose</span></div>
+<p class="eyebrow">[secure_session::initialized]</p>
+<h1 data-text="Nicolas Daniel Santos" id="hero-title">Nicolas Daniel Santos</h1>
+<p class="role-line">Full Stack Developer <span>//</span> Cybersecurity Student</p>
+<p class="hero-text">Construo aplicações web completas da interface ao banco de dados, aplicando validação, autenticação, controle de acesso e documentação como parte da arquitetura — não como correção tardia.</p>
+<ul aria-label="Resumo profissional" class="hero-meta">
+<li><span class="meta-key">STATUS</span><strong class="status-online">OPEN_TO_INTERNSHIP</strong></li>
+<li><span class="meta-key">NODE</span><strong>Campinas_SP</strong></li>
+<li><span class="meta-key">EDU</span><strong>ADS_IFSP::2027</strong></li>
+</ul>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#projects"><span aria-hidden="true">$</span> inspect_projects</a>
+<a class="btn btn-secondary" href="https://github.com/nicolasdanieldev" rel="noopener noreferrer" target="_blank">git://profile ↗</a>
+<button aria-controls="recruiterProfileDialog" aria-haspopup="dialog" class="btn btn-ghost profile-md-trigger" type="button">cat recruiter_profile.md</button>
+</div>
+<pre aria-hidden="true" class="hero-ascii">┌─ SECURITY PROFILE ───────────────────┐
+│ identity_verified ............. TRUE │
+│ secure_development ........... ACTIVE │
+│ learning_process ........ CONTINUOUS │
+└──────────────────────────────────────┘</pre>
+</div>
+<aside aria-label="Diagnóstico do perfil profissional" class="system-profile terminal-window reveal">
+<div class="terminal-bar"><span aria-hidden="true" class="terminal-dots"><i></i><i></i><i></i></span><strong>system_diagnostic.sh</strong><span>PID 2027</span></div>
+<div class="profile-identity">
+<div class="identity-ring"><img alt="Serpente tecnológica, símbolo visual do NicoVerse" fetchpriority="high" height="192" src="https://nicoverse.netlify.app/nicoverse-serpent-192.webp" width="192"/></div>
+<div><span class="status-line"><i aria-hidden="true"></i> AUTHENTICATED</span><strong>Nicolas Daniel</strong><small>UID: fullstack_secure_dev</small></div>
+</div>
+<dl class="profile-table">
+<div><dt>target_role</dt><dd>Full Stack Internship</dd></div>
+<div><dt>core_stack</dt><dd>JS // Python // SQL</dd></div>
+<div><dt>security</dt><dd>OWASP // Auth // Logs</dd></div>
+<div><dt>availability</dt><dd class="status-online">TRUE</dd></div>
+</dl>
+<div aria-label="Indicadores técnicos" class="diagnostic-output" data-i18n-aria-label="technicalIndicators" role="group">
+<div><span>web_development</span><strong>PROJECT_EVIDENCE</strong></div>
+<div><span>secure_coding</span><strong>APPLIED_PRACTICE</strong></div>
+<div><span>data_and_apis</span><strong>PROJECT_EVIDENCE</strong></div>
+</div>
+</aside>
+</div>
+<div aria-label="Métricas rápidas" class="container boot-metrics" role="group">
+<span><b>17+</b> projects</span><span><b>2ND</b> hackathon_rank</span><span><b>3</b> focus_areas</span><span><b>IFSP</b> academic_node</span>
+</div>
+</section>
+<section aria-labelledby="recruiter-title" class="section recruiter-brief" id="recruiterBrief">
+<div class="container">
+<header class="section-heading reveal terminal-heading">
+<p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> cat profile/audit.log</p>
+<h2 id="recruiter-title">Professional audit log</h2>
+<p>Resumo verificável da formação, prática e direção profissional.</p>
+</header>
+<div class="audit-layout">
+<article class="audit-summary terminal-window reveal">
+<div class="terminal-bar"><strong>recruiter_scan.json</strong><span>READ_ONLY</span></div>
+<dl class="quick-facts">
+<div><dt>objective</dt><dd>Meu objetivo é demonstrar minhas competências em cibersegurança por meio de projetos práticos, análises de vulnerabilidades e aplicação de boas práticas de proteção de sistemas, redes e dados, evidenciando minha capacidade de identificar riscos, propor soluções e contribuir para ambientes digitais mais seguros.</dd></div>
+<div><dt>education</dt><dd>ADS no Instituto Federal (IFSP) Campinas — conclusão prevista em 2027.</dd></div>
+<div><dt>evidence</dt><dd>Projetos pessoais e acadêmicos, e segurança em primeiro lugar</dd></div>
+<div><dt>differential</dt><dd>Experiência do usuário combinada a validação, autorização e pensamento defensivo.</dd></div>
+</dl>
+<div class="audit-actions"><a class="btn btn-primary" href="#projects">run project_scan</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/nicolasdanielsantos/" rel="noopener noreferrer" target="_blank">linkedin://connect</a></div>
+</article>
+<ol aria-label="Linha do tempo profissional" class="audit-log reveal">
+<li><time datetime="2022">2022</time><div><strong>TECHNICAL_COURSE_COMPLETED</strong><p>Formação em Informática com fundamentos de hardware, software e redes.</p></div></li>
+<li><time datetime="2025">2025</time><div><strong>DEVELOPMENT_BASE_COMPLETED</strong><p>Formação técnica em Desenvolvimento de Sistemas com fundamentos de Web, Banco de Dados e Lógica de Programação.</p></div></li>
+<li><time datetime="2025">2025</time><div><strong>ADS_PROCESS_STARTED</strong><p>Ingresso em Análise e Desenvolvimento de Sistemas no IFSP Campinas.</p></div></li>
+<li><time datetime="2025">2025</time><div><strong>SECURITY_MODULE_ENABLED</strong><p>Estudos contínuos em segurança digital, OWASP e desenvolvimento seguro.</p></div></li>
+</ol>
+</div>
+</div>
+</section>
+<p aria-live="polite" class="sr-only" id="recruiterModeStatus"></p>
+<section aria-labelledby="projects-title" class="section" id="projects">
+<div class="container">
+<header class="section-heading reveal terminal-heading">
+<p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> cat projects.md</p>
+<h2 id="projects-title">Builds orientados a problemas reais</h2>
+<p>Cada registro conecta problema, solução, responsabilidade técnica e tecnologias empregadas.</p>
+</header>
+<div class="filter-console reveal">
+<span class="filter-prompt">filter --category=</span>
+<div aria-label="Filtrar projetos" class="filter-bar" role="group">
+<button aria-pressed="true" class="filter-btn active" data-filter="all" type="button">all</button>
+<button aria-pressed="false" class="filter-btn" data-filter="fullstack" type="button">fullstack</button>
+<button aria-pressed="false" class="filter-btn" data-filter="cyber" type="button">security</button>
+<button aria-pressed="false" class="filter-btn" data-filter="ai" type="button">ai_data</button>
+</div>
+<output aria-live="polite" class="filter-status" id="filterStatus">5 registros encontrados</output>
+</div>
+<div class="projects-grid" id="projectsGrid">
+<article class="project-card reveal" data-category="fullstack cyber" data-project="salontech">
+<div class="project-terminal-bar"><span>repo://salontech</span><b>STATUS::STABLE</b></div>
+<div class="project-media"><img alt="Tela do sistema de gestão SalonTech" decoding="async" height="675" loading="lazy" src="https://nicoverse.netlify.app/assets/projects/salontech.jpg" width="1200"/><span aria-hidden="true" class="project-scanline"></span></div>
+<div class="project-content"><div class="project-kicker"><span>ACADEMIC</span><span>TEAM_BUILD</span><span>FULLSTACK</span></div><h3>SalonTech</h3><p><strong>problem://</strong> salões dependem de planilhas, registros manuais e dados espalhados.</p><p><strong>solution://</strong> sistema web para centralizar clientes, funcionários, serviços e operação.</p><div class="case-grid"><div><strong>my_scope</strong><span>Interface, fluxo e integração de recursos.</span></div><div><strong>security</strong><span>Validação, autenticação e controle de acesso.</span></div></div><ul class="stack-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>Supabase</li><li>Firebase</li><li>Banco de Dados (View) (Trigger)</li></ul><a class="repo-button" href="https://github.com/ThePlayer3K/SalonTech" rel="noopener noreferrer" target="_blank"><img alt="" aria-hidden="true" class="repo-icon" height="18" src="https://nicoverse.netlify.app/icons/git_github.svg" width="18"/>Ver Repositório</a></div>
+</article>
+<article class="project-card reveal" data-category="fullstack ai" data-project="techfinance">
+<div class="project-terminal-bar"><span>repo://techfinance</span><b>STATUS::DEPLOYED</b></div>
+<div class="project-media"><img alt="Dashboard financeiro do TechFinance" decoding="async" height="675" loading="lazy" src="https://nicoverse.netlify.app/assets/projects/techfinance.png" width="1200"/><span aria-hidden="true" class="project-scanline"></span></div>
+<div class="project-content"><div class="project-kicker"><span>PERSONAL</span><span>AI_DATA</span><span>FULLSTACK</span></div><h3>TechFinance</h3><p><strong>problem://</strong> falta de visibilidade sobre gastos, saldo e metas financeiras.</p><p><strong>solution://</strong> aplicação que transforma movimentações em dados organizados e acionáveis.</p><ul class="stack-list"><li>JavaScript</li><li>Node.js</li><li>REST API</li><li>PostgreSQL</li></ul><div class="project-actions"><a class="repo-button" href="https://tech-finances-v2.onrender.com/" rel="noopener noreferrer" target="_blank">Abrir projeto ↗</a><a class="repo-button secondary" href="https://github.com/nicolasdanieldev/tech-finances-v2" rel="noopener noreferrer" target="_blank"><img alt="" aria-hidden="true" class="repo-icon" height="18" src="https://nicoverse.netlify.app/icons/git_github.svg" width="18"/>Ver Repositório</a></div></div>
+</article>
+<article class="project-card reveal" data-category="fullstack ai" data-project="ecotrip">
+<div class="project-terminal-bar"><span>repo://ecotrip</span><b>STATUS::DOCUMENTED</b></div>
+<div class="project-media"><img alt="Calculadora de impacto ambiental EcoTrip" decoding="async" height="675" loading="lazy" src="https://nicoverse.netlify.app/assets/projects/ecotrip.jpg" width="1200"/><span aria-hidden="true" class="project-scanline"></span></div>
+<div class="project-content"><div class="project-kicker"><span>SUSTAINABILITY</span><span>DATA_VIZ</span></div><h3>EcoTrip Impact Calculator</h3><p><strong>problem://</strong> impacto ambiental de rotas e transportes é difícil de visualizar.</p><p><strong>solution://</strong> calculadora comparativa que transforma emissões em informação compreensível.</p><ul class="stack-list"><li>JavaScript</li><li>Chart.js</li><li>Web Storage</li><li>HTML</li><li>CSS</li></ul><a class="repo-button" href="https://github.com/nicolasdanieldev/EcoTrip-Calculadora-Inteligente-de-Impacto-Ambiental" rel="noopener noreferrer" target="_blank"><img alt="" aria-hidden="true" class="repo-icon" height="18" src="https://nicoverse.netlify.app/icons/git_github.svg" width="18"/>Ver Repositório</a></div>
+</article>
+<article class="project-card reveal" data-category="fullstack cyber" data-project="disparamotors" data-recruiter-secondary="">
+<div class="project-terminal-bar"><span>repo://disparamotors</span><b class="status-warning">STATUS::BUILDING</b></div>
+<div class="project-media"><img alt="Interface em desenvolvimento do DisparaMotors" decoding="async" height="675" loading="lazy" src="https://nicoverse.netlify.app/assets/projects/disparamotors.jpg" width="1200"/><span aria-hidden="true" class="project-scanline"></span></div>
+<div class="project-content"><div class="project-kicker"><span>SAAS</span><span>WORK_IN_PROGRESS</span></div><h3>DisparaMotors</h3><p><strong>problem://</strong> vendedores precisam gerenciar anúncios e encontrar compradores com mais clareza.</p><p><strong>solution://</strong> plataforma para conectar as duas pontas e centralizar interações.</p><ul class="stack-list"><li>JavaScript</li><li>Node.js</li><li>FastAPI</li></ul><p class="development-status"><span aria-hidden="true">●</span> process_running — repositório ainda não publicado.</p></div>
+</article>
+<article class="project-card reveal" data-category="fullstack ai" data-project="gestures">
+<div class="project-terminal-bar"><span>repo://ia-gestos</span><b>STATUS::PUBLISHED</b></div>
+<div class="project-media"><img alt="Interface da IA de reconhecimento de gestos com a mão" decoding="async" height="675" loading="lazy" src="https://nicoverse.netlify.app/assets/gestos-ai-preview.png" width="1200"/><span aria-hidden="true" class="project-scanline"></span></div>
+<div class="project-content"><div class="project-kicker"><span>FIAP</span><span>TensorFlow</span><span>Python</span></div><h3>IA de Reconhecimento de Gestos com a Mão</h3><p><strong>objective://</strong> O objetivo central não foi programar uma IA do zero, mas entender na prática como um modelo aprende a partir de exemplos. Nesta versão, o projeto foi levado para um formato mais profissional, rodando localmente em Python com interface visual, suavização das predições e registro dos resultados.</p><ul class="stack-list"><li>OpenCV (WebCam)</li><li>Python 3.11</li></ul><a aria-label="Ver repositório do projeto IA de Reconhecimento de Gestos com a Mão no GitHub" class="repo-button" href="https://github.com/nicolasdanieldev/desafio-ia-gestos-profissional" rel="noopener noreferrer" target="_blank"><img alt="" aria-hidden="true" class="repo-icon" height="18" src="https://nicoverse.netlify.app/icons/git_github.svg" width="18"/>Ver Repositório</a></div>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="lab-title" class="section alt" id="lab">
+<div class="container">
+<header class="section-heading reveal terminal-heading">
+<p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ./secure_dev_lab --interactive</p>
+<h2 id="lab-title">Automated vulnerability sandbox</h2>
+<p>Selecione uma ameaça para executar uma simulação segura de detecção, causa e mitigação.</p>
+</header>
+<div class="lab-layout">
+<div class="scanner-control terminal-window reveal">
+<div class="terminal-bar"><strong>scanner_control.panel</strong><span>INTERACTIVE</span></div>
+<p class="scanner-label">SELECT_TEST_VECTOR:</p>
+<div aria-label="Escolher vulnerabilidade" class="lab-buttons" role="group">
+<button aria-controls="labOutput" aria-pressed="true" class="lab-btn active" data-risk="sql" type="button">[01] SQL_INJECTION</button>
+<button aria-controls="labOutput" aria-pressed="false" class="lab-btn" data-risk="xss" type="button">[02] XSS</button>
+<button aria-controls="labOutput" aria-pressed="false" class="lab-btn" data-risk="weak-password" type="button">[03] WEAK_AUTH</button>
+<button aria-controls="labOutput" aria-pressed="false" class="lab-btn" data-risk="idor" type="button">[04] IDOR</button>
+</div>
+<dl class="scanner-manifest"><div><dt>engine</dt><dd>NicoGuard 2.7</dd></div><div><dt>mode</dt><dd>defensive_simulation</dd></div><div><dt>target</dt><dd>web_application</dd></div></dl>
+</div>
+<aside aria-label="Resultado da análise de segurança" class="lab-console terminal-window reveal">
+<div class="terminal-bar console-header"><span>audit_stream.log</span><strong id="labSeverity">SEVERITY::HIGH</strong></div>
+<pre aria-atomic="true" aria-live="polite" id="labOutput">[00:00:01] initializing scanner...
+[00:00:02] loading OWASP ruleset... OK
+[00:00:03] testing input boundary...
+
+RISK_DETECTED :: A03_INJECTION
+CAUSE         :: raw input reached query layer
+
+MITIGATION
+  [✓] parameterized queries
+  [✓] strict input validation
+  [✓] database least privilege
+
+SCAN_STATUS   :: ACTION_REQUIRED</pre>
+<div aria-hidden="true" class="log-stream"><span>[INFO] TLS channel active</span><span>[WARN] anomalous request detected</span><span>[SYS] audit trail preserved</span></div>
+</aside>
+</div>
+</div>
+</section>
+<section aria-labelledby="stack-title" class="section" id="stack">
+<div class="container">
+<header class="section-heading reveal terminal-heading">
+<p class="terminal-command"><span class="prompt-user">root@stack</span><span class="prompt-path">:~#</span> ls --all --maturity</p>
+<h2 id="stack-title">Core competencies &amp; secure tech stack</h2>
+<p>Ferramentas e tecnologias organizadas por contexto operacional e nível de maturidade.</p>
+</header>
+<div class="skills-terminal-grid">
+<article class="skills-console-card reveal">
+<div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=01</span></div>
+<div class="skills-card-content"><h3>01/CORE_DEVELOPMENT</h3><div class="skills-flex-list">
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/html5.svg" width="32"/></span><span class="skill-label">HTML5</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/css3.svg" width="32"/></span><span class="skill-label">CSS3</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/javascript.svg" width="32"/></span><span class="skill-label">JavaScript</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/java.svg" width="32"/></span><span class="skill-label">Java</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/c.svg" width="32"/></span><span class="skill-label">C</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/typescript.svg" width="32"/></span><span class="skill-label">TypeScript</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/react.svg" width="32"/></span><span class="skill-label">React</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/python.svg" width="32"/></span><span class="skill-label">Python</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/csharp.svg" width="32"/></span><span class="skill-label">C#</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/nodejs.svg" width="32"/></span><span class="skill-label">Node.js</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/sql.svg" width="32"/></span><span class="skill-label">SQL</span></div>
+</div></div>
+</article>
+<article class="skills-console-card reveal">
+<div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=02</span></div>
+<div class="skills-card-content"><h3>02/SECURITY_INFRA</h3><div class="skills-flex-list">
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/linux.svg" width="32"/></span><span class="skill-label">Linux</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/owasp.svg" width="32"/></span><span class="skill-label">OWASP</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/docker.svg" width="32"/></span><span class="skill-label">Docker</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/git.svg" width="32"/></span><span class="skill-label">Git/GitHub</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/fastapi.svg" width="32"/></span><span class="skill-label">FastAPI</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/auth_rbac.svg" width="32"/></span><span class="skill-label">Auth/RBAC</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/log_analysis.svg" width="32"/></span><span class="skill-label">Log Analysis</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/cloud.svg" width="32"/></span><span class="skill-label">Cloud</span></div>
+</div></div>
+</article>
+<article class="skills-console-card exploring-console-card reveal">
+<div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=03</span></div>
+<div class="skills-card-content"><h3>03/R&amp;D_EXPLORING</h3><div class="skills-flex-list">
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand skill-logo--aws" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/aws.svg" width="32"/></span><span class="skill-label">AWS</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/azure.svg" width="32"/></span><span class="skill-label">Azure</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/genai.svg" width="32"/></span><span class="skill-label">GenAI</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo skill-logo--brand" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/brands/mongodb.svg" width="32"/></span><span class="skill-label">MongoDB</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/machine_learning.svg" width="32"/></span><span class="skill-label">Machine Learning</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/power_bi.svg" width="32"/></span><span class="skill-label">Power BI</span></div>
+<div class="skill-micro-card"><span class="skill-icon-wrap"><img alt="" aria-hidden="true" class="animated-icon skill-logo" decoding="async" height="32" loading="lazy" src="https://nicoverse.netlify.app/icons/iot_aiot.svg" width="32"/></span><span class="skill-label">IoT/AIoT</span></div>
+</div></div>
+</article>
+<article class="skills-console-card language-console-card reveal">
+<div class="card-terminal-bar"><span class="prompt-user">root@languages:~$</span> <span>cat proficiency.json</span></div>
+<div class="skills-card-content"><h3>04/LANGUAGES</h3><div class="skills-flex-list language-skills-list">
+<div class="skill-micro-card language-skill-card">
+<span class="language-flag-wrap"><img alt="" aria-hidden="true" class="language-flag" decoding="async" height="36" loading="lazy" src="https://nicoverse.netlify.app/assets/flags/gb.png" width="48"/></span>
+<span class="skill-label">Inglês</span>
+<span class="language-level"><strong>B1</strong> // Intermediário</span>
+</div>
+<div class="skill-micro-card language-skill-card">
+<span class="language-flag-wrap"><img alt="" aria-hidden="true" class="language-flag" decoding="async" height="36" loading="lazy" src="https://nicoverse.netlify.app/assets/flags/es.png" width="48"/></span>
+<span class="skill-label">Espanhol</span>
+<span class="language-level"><strong>Básico</strong> // Em desenvolvimento</span>
+</div>
+<div class="skill-micro-card language-skill-card">
+<span class="language-flag-wrap"><img alt="" aria-hidden="true" class="language-flag" decoding="async" height="36" loading="lazy" src="https://nicoverse.netlify.app/assets/flags/br.png" width="48"/></span>
+<span class="skill-label">Português</span>
+<span class="language-level"><strong>Nativo</strong> // Fluente</span>
+</div>
+</div></div>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="certifications-title" class="section alt" id="certifications">
+<div class="container">
+<header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ls credentials/ --verify</p><h2 id="certifications-title">Verified learning vault</h2><p>Formações e certificações que sustentam a prática apresentada nos projetos.</p></header>
+<div class="credential-grid">
+<article class="credential-card credential-card--featured reveal"><div class="credential-img-container"><img alt="Comprovante AWS Certified Cloud Practitioner com identificadores sensíveis ocultados" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1773960733934.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;AWS_CERT&gt;</span></div></div><div class="credential-info"><span>AWS // CERTIFIED</span><h3>AWS Certified Cloud Practitioner</h3><p>Fundamentos de nuvem, segurança, arquitetura, custos e responsabilidade compartilhada.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado FIAP Cloud Fundamentals" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1768344085828.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;CLOUD_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Soluções Tecnológicas</h3><p>IA, blockchain, VR/AR e IoT.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado FIAP Python Development" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1751591852262.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;PYTHON_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Python Development</h3><p>Python, estruturas de dados, lógica e automação.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado SENAI Segurança Cibernética" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1779562055342.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;SECURITY_CERT&gt;</span></div></div><div class="credential-info"><span>SENAI // COMPLETED</span><h3>Segurança Cibernética</h3><p>Ameaças comuns, boas práticas digitais e proteção de dados.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado SENAI Cibernética com documento pessoal ocultado" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/senai-cybersecurity-redacted.webp"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;CIBERNETIC_CERT&gt;</span></div></div><div class="credential-info"><span>SENAI // COMPLETED</span><h3>Segurança Cibernética</h3><p>Fundamentos de engenharia social, prevenção contra vírus e segurança digital.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado de Segurança da Informação com documento pessoal ocultado" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/ifrs-security-redacted.webp"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;SECURITY_CERT&gt;</span></div></div><div class="credential-info"><span>IFRS // COMPLETED</span><h3>Segurança da Informação</h3><p>Aprofundamento em fundamentos e práticas de segurança da informação.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado FIAP Big Data e Analytics" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1770398786890.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;ANALYTICS_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Big Data &amp; Analytics</h3><p>Governança, NoSQL, machine learning e análise avançada.</p></div></article>
+<article class="credential-card reveal"><div class="credential-img-container"><img alt="Certificado Rocketseat NLW Operator" class="credential-img" data-cert-image="" loading="lazy" src="https://nicoverse.netlify.app/assets/imgs/1773751175187.jpg"/><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;FULL-STACK_CERT&gt;</span></div></div><div class="credential-info"><span>ROCKETSEAT // COMPLETED</span><h3>Full Stack</h3><p>Desenvolvimento de um projeto completo durante a NLW Operator.</p></div></article>
+</div>
+</div>
+</section>
+<section aria-labelledby="results-title" class="section" id="results">
+<div class="container"><header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ./metrics --summary</p><h2 id="results-title">System metrics</h2><p>Indicadores objetivos conectados à trajetória e aos projetos públicos.</p></header><div class="results-grid"><a aria-label="Ver evidência do Hackathon Show Rural Coopavel no GitHub" class="result-card reveal" href="https://github.com/nicolasdanieldev/Agro-Mind---Hackaton" rel="noopener noreferrer" target="_blank"><span>METRIC_01</span><strong>2º lugar</strong><p>Hackathon Show Rural Coopavel</p></a><a aria-label="Ver projetos públicos de Nicolas Daniel no GitHub" class="result-card reveal" href="https://github.com/nicolasdanieldev?tab=repositories" rel="noopener noreferrer" target="_blank"><span>METRIC_02</span><strong>17+</strong><p>Projetos pessoais e acadêmicos</p></a><article class="result-card reveal"><span>METRIC_03</span><strong>3 áreas</strong><p>Full Stack, IA e Cybersecurity</p></article><article class="result-card reveal"><span>METRIC_04</span><strong>IFSP</strong><p>ADS — Campinas</p></article></div></div>
+</section>
+<section aria-labelledby="contact-title" class="section contact alt" id="contact">
+<div class="container">
+<header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">guest@nicoverse</span><span class="prompt-path">:~$</span> ./encrypted_mailer</p><h2 id="contact-title">Open a secure channel</h2><p>Disponível para oportunidades de estágio, projetos acadêmicos e colaboração em desenvolvimento.</p></header>
+<div class="contact-layout">
+<div class="contact-copy terminal-window reveal"><div class="terminal-bar"><strong>connection_manifest</strong><span>TLS_1.3</span></div><dl class="contact-points"><div><dt>destination</dt><dd><a href="mailto:nicolas.d.daniell@gmail.com">nicolas.d.daniell@gmail.com</a></dd></div><div><dt>network</dt><dd><a href="https://www.linkedin.com/in/nicolasdanielsantos" rel="noopener noreferrer" target="_blank">linkedin/nicolasdanielsantos</a></dd></div><div><dt>repository</dt><dd><a href="https://github.com/nicolasdanieldev" rel="noopener noreferrer" target="_blank">github/nicolasdanieldev</a></dd></div><div><dt>location</dt><dd>Campinas_SP_BR</dd></div></dl><button class="copy-email" data-email="nicolas.d.daniell@gmail.com" type="button">copy --email</button><p aria-live="polite" class="copy-status sr-only"></p></div>
+<div class="contact-card terminal-window reveal">
+<div class="terminal-bar"><strong>compose_message.enc</strong><span class="encryption-status"><i aria-hidden="true"></i> ENCRYPTION_READY</span></div>
+<form accept-charset="UTF-8" action="https://formspree.io/f/xovogjdk" class="contact-form" method="POST">
+<input aria-hidden="true" autocomplete="off" class="honeypot" name="_gotcha" tabindex="-1" type="text"/>
+<div class="form-field">
+<label for="contactName">[identity]</label>
+<input aria-describedby="contactNameError" aria-invalid="false" autocapitalize="words" autocomplete="name" id="contactName" maxlength="80" minlength="2" name="name" placeholder="seu nome" required="" type="text"/>
+<p aria-live="polite" class="field-error" id="contactNameError"></p>
+</div>
+<div class="form-field">
+<label for="contactEmail">[return_address]</label>
+<input aria-describedby="contactEmailError" aria-invalid="false" autocapitalize="none" autocomplete="email" id="contactEmail" inputmode="email" maxlength="254" name="email" placeholder="email@dominio.com" required="" spellcheck="false" type="email"/>
+<p aria-live="polite" class="field-error" id="contactEmailError"></p>
+</div>
+<div class="form-field form-field--wide">
+<label for="contactSubject">[subject]</label>
+<input aria-describedby="contactSubjectError" aria-invalid="false" id="contactSubject" maxlength="120" minlength="5" name="subject" placeholder="oportunidade, projeto ou colaboração" required="" type="text"/>
+<p aria-live="polite" class="field-error" id="contactSubjectError"></p>
+</div>
+<div class="form-field form-field--wide">
+<label for="contactMessage"><span>[payload]</span><span class="field-counter" data-message-count="">0/2000</span></label>
+<textarea aria-describedby="contactMessageError messageBrief" aria-invalid="false" id="contactMessage" maxlength="2000" minlength="20" name="message" placeholder="Conte o contexto, seu objetivo e qual seria o próximo passo ideal..." required="" spellcheck="true"></textarea>
+<p aria-live="polite" class="field-error" id="contactMessageError"></p>
+</div>
+<div aria-labelledby="preflightTitle" class="form-security-check">
+<div class="preflight-heading"><span id="preflightTitle">preflight_validation</span><strong aria-live="polite" data-form-readiness="">0/4 READY</strong></div>
+<ul aria-label="Validação dos campos" class="preflight-list">
+<li data-check="name"><i aria-hidden="true"></i><span>identity</span><b data-check-state="">PENDING</b></li>
+<li data-check="email"><i aria-hidden="true"></i><span>return_address</span><b data-check-state="">PENDING</b></li>
+<li data-check="subject"><i aria-hidden="true"></i><span>subject</span><b data-check-state="">PENDING</b></li>
+<li data-check="message"><i aria-hidden="true"></i><span>payload</span><b data-check-state="">PENDING</b></li>
+</ul>
+<p id="messageBrief">brief_hint:// contexto + objetivo + próximo passo ajudam a construir uma resposta mais útil.</p>
+</div>
+<p class="form-privacy">privacy_notice:// dados processados pelo Formspree apenas para responder ao contato.</p>
+<button class="form-submit" type="submit">encrypt_and_send ↗</button>
+<p aria-live="polite" class="form-status" role="status"></p>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<dialog aria-labelledby="certificateDialogTitle" class="certificate-dialog" id="certificateDialog">
+<div class="certificate-viewer-shell">
+<header class="certificate-viewer-toolbar">
+<div><strong id="certificateDialogTitle">certificate_preview</strong><span data-certificate-title=""></span></div>
+<button aria-label="Fechar certificado" class="certificate-viewer-close" type="button">×</button>
+</header>
+<div class="certificate-viewer-stage">
+<img alt="" data-certificate-preview="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="/>
+</div>
+</div>
+</dialog>
+<dialog aria-labelledby="recruiterProfileTitle" class="readme-dialog" id="recruiterProfileDialog">
+<div class="readme-shell">
+<header class="readme-toolbar">
+<div class="readme-file-identity">
+<span aria-hidden="true" class="readme-file-icon">MD</span>
+<span><strong id="recruiterProfileTitle">recruiter_profile.md</strong><small>profile/readme</small></span>
+</div>
+<div class="readme-toolbar-actions">
+<div aria-label="Modo de visualização" class="readme-tabs" role="tablist">
+<button aria-controls="recruiterProfilePreview" aria-selected="true" class="readme-tab active" data-readme-view="preview" id="recruiterProfilePreviewTab" role="tab" type="button">Preview</button>
+<button aria-controls="recruiterProfileRaw" aria-selected="false" class="readme-tab" data-readme-view="raw" id="recruiterProfileRawTab" role="tab" type="button">Raw</button>
+</div>
+<a class="readme-download" download="" href="https://nicoverse.netlify.app/assets/docs/recruiter_profile.md">download .md</a>
+<button aria-label="Fechar recruiter_profile.md" class="readme-close" type="button">×</button>
+</div>
+</header>
+<div aria-live="polite" class="readme-status" role="status">
+<span><i aria-hidden="true"></i> FILE_VERIFIED</span>
+<span data-readme-meta="">loading profile...</span>
+</div>
+<div class="readme-layout">
+<nav aria-label="Índice do perfil profissional" class="readme-toc">
+<strong>ON_THIS_PAGE</strong>
+<div data-readme-toc=""><span>indexing...</span></div>
+</nav>
+<article aria-labelledby="recruiterProfilePreviewTab" class="markdown-body" data-readme-preview="" id="recruiterProfilePreview" role="tabpanel" tabindex="0">
+<p class="readme-loading">rendering recruiter_profile.md...</p>
+</article>
+<pre aria-labelledby="recruiterProfileRawTab" class="markdown-raw" hidden="" id="recruiterProfileRaw" role="tabpanel" tabindex="0"><code data-readme-raw=""></code></pre>
+</div>
+</div>
+</dialog>
+<footer class="site-footer">
+<div class="container footer-shell">
+<p class="footer-signature"><span>© 2026 Nicolas Daniel Santos</span><small>NICOVERSE_OS // SESSION_ACTIVE</small></p>
+<div class="footer-actions">
+<a aria-label="Abrir perfil de Nicolas Daniel no GitHub" class="footer-action footer-github" href="https://github.com/nicolasdanieldev" rel="noopener noreferrer" target="_blank">
+<img alt="" aria-hidden="true" class="footer-github-icon" height="24" src="https://nicoverse.netlify.app/icons/github.svg" width="24"/>
+<span><strong>GitHub</strong><small>@nicolasdanieldev</small></span>
+</a>
+<a aria-label="Voltar ao topo" class="footer-action footer-top" href="#top">
+<span aria-hidden="true" class="footer-top-icon">↑</span>
+<span><strong class="footer-top-label">Voltar ao topo</strong><small>cd /top</small></span>
+</a>
+</div>
+</div>
+</footer>
+<!-- OVERLAY DE CONEXÃO OFF-LINE -->
+<div aria-describedby="net-guard-description" aria-labelledby="net-guard-title" aria-modal="true" class="network-guard-modal" hidden="" id="network-guard-modal" role="alertdialog">
+<div class="net-guard-content" tabindex="-1">
+<div aria-hidden="true" class="net-guard-icon">
+<svg class="pulse-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M1 1l22 22M16.72 11.06A10.94 10.94 0 0119 12.55M5 12.55a10.94 10.94 0 015.17-2.39M10.71 5.05A16 16 0 0122.58 9M1.42 9a15.91 15.91 0 014.7-3.16M8.53 16.11a6 6 0 016.95 0M12 20h.01"></path>
+</svg>
+</div>
+<span class="net-alert-badge">[CONNECTION_SEVERED]</span>
+<h2 id="net-guard-title">REDE INDISPONÍVEL // SYSTEM OFFLINE</h2>
+<p id="net-guard-description">O portfólio NicoVerse requer uma conexão ativa com a internet para sincronizar módulos de dados e validar regras de segurança.</p>
+<div aria-live="assertive" class="net-status-box">
+<span>STATUS: <strong class="offline-text" id="net-status-label">DISCONNECTED</strong></span>
+<span class="ping-loader" id="net-reconnect-label">Aguardando reconexão...</span>
+</div>
+</div>
+</div>
+<script defer="" src="https://nicoverse.netlify.app/i18n.js"></script>
+<script defer="" src="https://nicoverse.netlify.app/network-guard.js"></script>
+<script defer="" src="https://nicoverse.netlify.app/index.js"></script>
+</body>
+</html>

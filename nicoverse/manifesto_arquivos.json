@@ -1,0 +1,402 @@
+{
+  "site": "Nicoverse",
+  "fonte_html": "Nicolas Daniel Santos _ Full Stack & Cybersecurity.html",
+  "origem_estatica": "https://nicoverse.netlify.app/",
+  "origem_codigo_referencia": "https://github.com/nicolasdanieldev/nicoverse-portfolio",
+  "nota": "Os recursos foram REFERENCIADOS pelo HTML; seus bytes NÃO estão embutidos no arquivo enviado. Consulte o script recuperar_arquivos.py para obtê-los do site de produção.",
+  "recursos": [
+    {
+      "caminho": "404.html",
+      "referenciado_em": [
+        "referência dinâmica / página auxiliar"
+      ],
+      "opcional": true
+    },
+    {
+      "caminho": "404.js",
+      "referenciado_em": [
+        "referência dinâmica / página auxiliar"
+      ],
+      "opcional": true
+    },
+    {
+      "caminho": "apple-touch-icon-180.png",
+      "referenciado_em": [
+        "link[href]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/docs/recruiter_profile.en.md",
+      "referenciado_em": [
+        "referência dinâmica / página auxiliar"
+      ],
+      "opcional": true
+    },
+    {
+      "caminho": "assets/docs/recruiter_profile.md",
+      "referenciado_em": [
+        "a[href]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/flags/br.png",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/flags/es.png",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/flags/gb.png",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/gestos-ai-preview.png",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1751591852262.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1768344085828.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1770398786890.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1773751175187.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1773960733934.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/1779562055342.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/ifrs-security-redacted.webp",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/imgs/senai-cybersecurity-redacted.webp",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/projects/disparamotors.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/projects/ecotrip.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/projects/salontech.jpg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "assets/projects/techfinance.png",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "i18n.js",
+      "referenciado_em": [
+        "script[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/auth_rbac.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/aws.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/azure.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/c.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/csharp.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/css3.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/docker.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/fastapi.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/git.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/html5.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/java.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/javascript.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/linux.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/mongodb.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/nodejs.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/python.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/react.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/brands/typescript.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/cloud.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/genai.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/git_github.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/github.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/iot_aiot.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/log_analysis.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/machine_learning.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/owasp.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/power_bi.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "icons/sql.svg",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "index.css",
+      "referenciado_em": [
+        "link[href]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "index.js",
+      "referenciado_em": [
+        "script[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "network-guard.js",
+      "referenciado_em": [
+        "script[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "nicoverse-mark-96.webp",
+      "referenciado_em": [
+        "img[src]",
+        "link[href]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "nicoverse-serpent-192.webp",
+      "referenciado_em": [
+        "img[src]"
+      ],
+      "opcional": false
+    },
+    {
+      "caminho": "theme-init.js",
+      "referenciado_em": [
+        "script[src]"
+      ],
+      "opcional": false
+    }
+  ]
+}

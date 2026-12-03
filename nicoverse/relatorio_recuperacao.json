@@ -1,0 +1,231 @@
+{
+  "origem": "https://nicoverse.netlify.app/",
+  "recuperado": [
+    {
+      "arquivo": "404.html",
+      "bytes": 3980
+    },
+    {
+      "arquivo": "404.js",
+      "bytes": 1524
+    },
+    {
+      "arquivo": "apple-touch-icon-180.png",
+      "bytes": 66094
+    },
+    {
+      "arquivo": "assets/docs/recruiter_profile.en.md",
+      "bytes": 8179
+    },
+    {
+      "arquivo": "assets/docs/recruiter_profile.md",
+      "bytes": 9209
+    },
+    {
+      "arquivo": "assets/flags/br.png",
+      "bytes": 816
+    },
+    {
+      "arquivo": "assets/flags/es.png",
+      "bytes": 673
+    },
+    {
+      "arquivo": "assets/flags/gb.png",
+      "bytes": 395
+    },
+    {
+      "arquivo": "assets/gestos-ai-preview.png",
+      "bytes": 35407
+    },
+    {
+      "arquivo": "assets/imgs/1751591852262.jpg",
+      "bytes": 77977
+    },
+    {
+      "arquivo": "assets/imgs/1768344085828.jpg",
+      "bytes": 25176
+    },
+    {
+      "arquivo": "assets/imgs/1770398786890.jpg",
+      "bytes": 153478
+    },
+    {
+      "arquivo": "assets/imgs/1773751175187.jpg",
+      "bytes": 52787
+    },
+    {
+      "arquivo": "assets/imgs/1773960733934.jpg",
+      "bytes": 66413
+    },
+    {
+      "arquivo": "assets/imgs/1779562055342.jpg",
+      "bytes": 143665
+    },
+    {
+      "arquivo": "assets/imgs/ifrs-security-redacted.webp",
+      "bytes": 318598
+    },
+    {
+      "arquivo": "assets/imgs/senai-cybersecurity-redacted.webp",
+      "bytes": 83700
+    },
+    {
+      "arquivo": "assets/projects/disparamotors.jpg",
+      "bytes": 47132
+    },
+    {
+      "arquivo": "assets/projects/ecotrip.jpg",
+      "bytes": 110131
+    },
+    {
+      "arquivo": "assets/projects/salontech.jpg",
+      "bytes": 47879
+    },
+    {
+      "arquivo": "assets/projects/techfinance.png",
+      "bytes": 187161
+    },
+    {
+      "arquivo": "i18n.js",
+      "bytes": 20456
+    },
+    {
+      "arquivo": "icons/auth_rbac.svg",
+      "bytes": 354
+    },
+    {
+      "arquivo": "icons/brands/aws.svg",
+      "bytes": 3755
+    },
+    {
+      "arquivo": "icons/brands/azure.svg",
+      "bytes": 1713
+    },
+    {
+      "arquivo": "icons/brands/c.svg",
+      "bytes": 241
+    },
+    {
+      "arquivo": "icons/brands/csharp.svg",
+      "bytes": 851
+    },
+    {
+      "arquivo": "icons/brands/css3.svg",
+      "bytes": 778
+    },
+    {
+      "arquivo": "icons/brands/docker.svg",
+      "bytes": 4452
+    },
+    {
+      "arquivo": "icons/brands/fastapi.svg",
+      "bytes": 3065
+    },
+    {
+      "arquivo": "icons/brands/git.svg",
+      "bytes": 778
+    },
+    {
+      "arquivo": "icons/brands/html5.svg",
+      "bytes": 607
+    },
+    {
+      "arquivo": "icons/brands/java.svg",
+      "bytes": 1540
+    },
+    {
+      "arquivo": "icons/brands/javascript.svg",
+      "bytes": 1144
+    },
+    {
+      "arquivo": "icons/brands/linux.svg",
+      "bytes": 193922
+    },
+    {
+      "arquivo": "icons/brands/mongodb.svg",
+      "bytes": 5611
+    },
+    {
+      "arquivo": "icons/brands/nodejs.svg",
+      "bytes": 1806
+    },
+    {
+      "arquivo": "icons/brands/python.svg",
+      "bytes": 2300
+    },
+    {
+      "arquivo": "icons/brands/react.svg",
+      "bytes": 2387
+    },
+    {
+      "arquivo": "icons/brands/typescript.svg",
+      "bytes": 943
+    },
+    {
+      "arquivo": "icons/cloud.svg",
+      "bytes": 197
+    },
+    {
+      "arquivo": "icons/genai.svg",
+      "bytes": 270
+    },
+    {
+      "arquivo": "icons/git_github.svg",
+      "bytes": 243
+    },
+    {
+      "arquivo": "icons/github.svg",
+      "bytes": 822
+    },
+    {
+      "arquivo": "icons/iot_aiot.svg",
+      "bytes": 202
+    },
+    {
+      "arquivo": "icons/log_analysis.svg",
+      "bytes": 136
+    },
+    {
+      "arquivo": "icons/machine_learning.svg",
+      "bytes": 264
+    },
+    {
+      "arquivo": "icons/owasp.svg",
+      "bytes": 180
+    },
+    {
+      "arquivo": "icons/power_bi.svg",
+      "bytes": 154
+    },
+    {
+      "arquivo": "icons/sql.svg",
+      "bytes": 934
+    },
+    {
+      "arquivo": "index.css",
+      "bytes": 70742
+    },
+    {
+      "arquivo": "index.js",
+      "bytes": 38892
+    },
+    {
+      "arquivo": "network-guard.js",
+      "bytes": 1970
+    },
+    {
+      "arquivo": "nicoverse-mark-96.webp",
+      "bytes": 5620
+    },
+    {
+      "arquivo": "nicoverse-serpent-192.webp",
+      "bytes": 16296
+    },
+    {
+      "arquivo": "theme-init.js",
+      "bytes": 412
+    }
+  ],
+  "existente": [],
+  "falhas": []
+}
