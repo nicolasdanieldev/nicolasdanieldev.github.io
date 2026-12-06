@@ -1,50 +1,616 @@
-<!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nicolas Daniel Santos — desenvolvimento de software, cibersegurança e pesquisa em IA. Projetos, formação e contato. Campinas, SP.">
-  <meta name="theme-color" content="#0e0e0e">
-  <title>Nicolas Daniel Santos — Software, Segurança & IA</title>
-  <script src="./theme.js?v=20261203-editorial"></script>
-  <link rel="stylesheet" href="./styles.css?v=20261203-editorial">
-  <script src="./script.js?v=20261203-editorial" defer></script>
-<style>.archive-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;margin:26px 0}.archive-grid figure{margin:0;border:1px solid var(--line);background:var(--surface)}.archive-grid img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block}.archive-grid figcaption{padding:10px 14px;font-family:var(--mono)}</style></head>
+  <meta name="theme-color" content="#060a0d">
+  <meta name="description" content="Portfólio técnico de Nicolas Daniel Santos: desenvolvimento Full Stack, segurança aplicada, APIs, dados e soluções orientadas a problemas reais.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Nicolas Daniel Santos | Full Stack // Secure by Design">
+  <meta property="og:description" content="Projetos, arquitetura, laboratório de segurança e competências técnicas em uma interface terminal premium.">
+  <meta property="og:image" content="https://nicolasdanieldev.github.io/apple-touch-icon-180.png">
+  <meta property="og:image:width" content="180">
+  <meta property="og:image:height" content="180">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nicolasdanieldev.github.io/">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nicolas Daniel Santos | Full Stack &amp; Cybersecurity">
+  <meta name="twitter:description" content="Projetos Full Stack, segurança aplicada, APIs, dados e soluções orientadas a problemas reais.">
+  <meta name="twitter:image" content="https://nicolasdanieldev.github.io/apple-touch-icon-180.png">
+  <link rel="canonical" href="https://nicolasdanieldev.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicolasdanieldev.github.io/?lang=pt">
+  <link rel="alternate" hreflang="en" href="https://nicolasdanieldev.github.io/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://nicolasdanieldev.github.io/">
+  <title>Nicolas Daniel Santos | Full Stack &amp; Cybersecurity</title>
+  <script src="theme-init.js"></script>
+  <link rel="icon" type="image/webp" href="nicoverse-mark-96.webp">
+  <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-  <header class="header"><div class="container navigation">
-    <a class="wordmark" href="#inicio" aria-label="Nicolas Daniel, início">nd<span aria-hidden="true">.</span></a>
-    <nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#stack">Stack</a><a href="#contato">Contato</a></nav>
-    <button class="theme-button" id="theme-toggle" type="button" aria-label="Ativar modo claro" hidden><span aria-hidden="true">◐</span> <span id="theme-label">Claro</span></button>
-  </div></header>
-  <main id="conteudo" class="container">
-    <section class="hero" id="inicio" aria-labelledby="nome">
-      <div class="hero-top mono"><span>PORTFÓLIO / 2026</span><span>CAMPINAS, SP · BRASIL</span></div>
-      <div class="hero-grid"><div><p class="overline">Desenvolvimento de software</p><h1 id="nome">Nicolas<br>Daniel Santos<span>.</span></h1></div>
-      <div class="hero-summary"><p class="intro">Desenvolvo aplicações web e sistemas de gestão.<br>Estudo segurança de software e modelos de linguagem na iniciação científica.</p><p class="status"><span aria-hidden="true"></span>Disponível para estágio</p><div class="social"><a class="link" href="https://github.com/nicolasdanieldev">GitHub <span aria-hidden="true">↗</span></a><a class="link" href="https://www.linkedin.com/in/nicolasdanielsantos/">LinkedIn <span aria-hidden="true">↗</span></a><a class="link" href="mailto:nicolas.d.daniell@gmail.com">E-mail <span aria-hidden="true">↗</span></a></div></div></div>
-      <div class="hero-bottom mono"><span>ADS / IFSP CAMPINAS</span><span>SOFTWARE · CIBERSEGURANÇA · IA</span><a class="link" href="#projetos">Ver trabalho <span aria-hidden="true">↓</span></a></div>
+  <div id="cyber-loader" class="cyber-loader" role="dialog" aria-labelledby="loader-title" aria-modal="true" aria-hidden="true" hidden>
+    <div class="loader-overlay-grid" aria-hidden="true"></div>
+    <div class="loader-scanline" aria-hidden="true"></div>
+    <div class="loader-container">
+      <div class="loader-header">
+        <span class="loader-badge"><i class="loader-status-led" aria-hidden="true"></i> <span data-i18n="loaderBadge">SIGNAL FOUND // NICO-VERSE</span></span>
+        <button id="skip-loader-btn" class="skip-loader-btn" type="button" aria-label="Pular animação de inicialização" data-i18n-aria-label="loaderSkip"><span data-i18n="loaderEnter">ESC / ENTRAR</span> <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="loader-reactor" aria-hidden="true">
+        <span class="loader-orbit loader-orbit--outer"></span>
+        <span class="loader-orbit loader-orbit--inner"></span>
+        <span class="loader-orbit loader-orbit--dashed"></span>
+        <span class="loader-reactor-core"><img src="nicoverse-mark-96.webp" alt="" width="58" height="58"></span>
+        <i class="loader-reactor-particle loader-reactor-particle--one"></i>
+        <i class="loader-reactor-particle loader-reactor-particle--two"></i>
+      </div>
+      <div class="loader-brand">
+        <p class="loader-kicker" data-i18n="loaderKicker">PORTFÓLIO INTERATIVO // CAMPINAS, BR</p>
+        <h1 id="loader-title" class="loader-glitch-title" aria-label="NICO//VERSE" data-text="NICO//VERSE">NICO//VERSE</h1>
+        <p class="loader-subtitle" data-i18n="loaderSubtitle">UM UNIVERSO DE CÓDIGO, SEGURANÇA E IDEIAS</p>
+      </div>
+      <div class="loader-terminal-box" aria-label="Log de inicialização do sistema" data-i18n-aria-label="loaderTerminalLabel">
+        <div class="terminal-topbar">
+          <span class="loader-dot loader-dot-red" aria-hidden="true"></span>
+          <span class="loader-dot loader-dot-yellow" aria-hidden="true"></span>
+          <span class="loader-dot loader-dot-green" aria-hidden="true"></span>
+          <span class="terminal-title">boot_sequence.sh — bash</span>
+        </div>
+        <div id="loader-log" class="terminal-log-content" aria-live="polite"></div>
+      </div>
+      <div class="loader-progress-wrap">
+        <div class="progress-info">
+          <span id="loader-status-text" data-i18n="loaderStatusInitial">Conectando identidade e foco técnico...</span>
+          <span id="loader-percent">0%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Progresso da inicialização" data-i18n-aria-label="loaderProgressLabel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="loader-bar" class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Ir para o conteúdo principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-shell">
+      <a class="brand" href="#hero" aria-label="NICOLAS DANIEL SANTOS — voltar ao início" data-i18n-aria-label="brandHome">
+        <img src="nicoverse-mark-96.webp" alt="" width="44" height="44">
+        <span><strong>NICOLAS DANIEL SANTOS </strong><small>FULL_STACK /</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="Navegação principal" data-i18n-aria-label="mainNavigation">
+        <a href="#projects">./projects</a>
+        <a href="#lab">./security_lab</a>
+        <a href="#stack">./stack</a>
+        <a href="#certifications">./certs</a>
+        <a href="#contact">./contact</a>
+        <div class="language-switch" role="group" aria-label="Idioma" data-i18n-aria-label="languageControl">
+          <button class="language-option active" type="button" data-language="pt" aria-pressed="true" aria-label="Português">
+            <img src="assets/flags/br.png" alt="" class="flag-icon">
+          </button>
+          <button class="language-option" type="button" data-language="en" aria-pressed="false" aria-label="English">
+            <img src="assets/flags/gb.png" alt="" class="flag-icon">
+          </button>
+        </div>
+        <button class="recruiter-toggle" type="button" aria-pressed="false" aria-controls="recruiterBrief">recruiter_mode</button>
+        <button class="theme-toggle" type="button" aria-label="Alternar tema claro" aria-pressed="false">light_mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="hero-scanline" aria-hidden="true"></div>
+      <span class="cursor-telemetry" data-cursor-telemetry aria-hidden="true">0x000 // 0x000</span>
+      <div class="container">
+        <div class="hero-topline">
+          <strong><i class="hero-led" aria-hidden="true"></i> IA ENGINEER <span>//</span> CIBERSEGURANÇA <span>//</span> DATA ANALYSIS</strong>
+          <span class="hero-system-status"><span>NODE: CAMPINAS_SP</span><span>|</span><span class="hero-state-indicator"><i aria-hidden="true"></i><b data-mode-status aria-live="polite" aria-atomic="true">STATE: CYBERSECURITY AND IA ENGINEER</b></span></span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="hero-telemetry"><span>[SYS.ID :: SEC_001]</span><span>[INSTITUTO FEDERAL_ADS :: 2027 / 2028]</span><span>[IC_RESEARCH :: ACTIVE]</span></p>
+            <h1 id="hero-title" aria-label="Nicolas Daniel Santos" data-text="Nicolas Daniel Santos">Nicolas Daniel Santos</h1>
+            <p class="role-line">INICIAÇÃO CIENTÍFICA <span>//</span> NETWORK &amp; APPLICATION SECURITY</p>
+            <div class="live-terminal">
+              <div class="terminal-tabs" role="tablist" aria-label="Comandos do perfil">
+                <button class="terminal-tab active" id="terminalTabWhoami" type="button" role="tab" aria-selected="true" aria-controls="heroTerminalOutput" data-terminal-view="whoami">[whoami]</button>
+                <button class="terminal-tab" id="terminalTabResearch" type="button" role="tab" aria-selected="false" aria-controls="heroTerminalOutput" data-terminal-view="ic_pesquisa">[ic_pesquisa]</button>
+                <button class="terminal-tab" id="terminalTabRecruiter" type="button" role="tab" aria-selected="false" aria-controls="heroTerminalOutput" data-terminal-view="recruiter">[recruiter.md]</button>
+              </div>
+              <p class="terminal-inline-command"><span>nicolas@campinas:~$</span> <b data-terminal-command>whoami</b><i aria-hidden="true"></i></p>
+              <p class="terminal-inline-output" id="heroTerminalOutput" role="tabpanel" tabindex="0" aria-labelledby="terminalTabWhoami" data-terminal-output>Graduando em Análise e Desenvolvimento de Sistemas (Instituto Federal de Campinas) e bolsista de Iniciação Científica, aprendendo com o uso na IA no futuro e entender sobre o comportamento delas como LLMs, APIs como (Anthropic e OpenAI), e plataformas orientadas a dados com objetivo em arquitetura limpa e com segurança.</p>
+              <span class="sr-only" data-terminal-status aria-live="polite"></span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects"><span aria-hidden="true">$</span> inspect_projects</a>
+              <a class="btn btn-secondary" href="https://github.com/nicolasdanieldev" target="_blank" rel="noopener noreferrer">git://profile ↗</a>
+              <button class="btn btn-ghost profile-md-trigger" type="button" aria-haspopup="dialog" aria-controls="recruiterProfileDialog" data-terminal-trigger="recruiter">cat recruiter_profile.md</button>
+            </div>
+          </div>
+          <aside class="runtime-state" aria-label="Estado reativo do perfil Nicolas">
+            <header class="runtime-state-header"><span>RUNTIME_STATE // REACTIVE</span><b>[MUTABLE_PROPS]</b></header>
+            <div class="runtime-code" role="group" aria-label="Objeto JavaScript nicolas">
+              <div class="runtime-line"><code>const nicolas = {</code></div>
+              <div class="runtime-line"><code>  mode: "</code><button class="state-mutator" type="button" data-state-mutator="mode" aria-label="Alternar modo entre Fullstack e Security"><span data-state-value="mode">IA ENGINEER</span></button><code>",</code></div>
+              <div class="runtime-line"><code>  base: "</code><span class="runtime-static">Campinas_SP // IFSP</span><code>",</code></div>
+              <div class="runtime-line"><code>  stack: [</code><button class="state-mutator" type="button" data-state-mutator="stack" aria-label="Alternar stack técnico"><span data-state-value="stack">"Python", "Node.js", "C#", "SQL"</span></button><code>],</code></div>
+              <div class="runtime-line"><code>  focus: "</code><button class="state-mutator" type="button" data-state-mutator="focus" aria-label="Alternar área de foco"><span data-state-value="focus">APIs &amp; IA</span></button><code>",</code></div>
+              <div class="runtime-line"><code>  status: "</code><span class="runtime-static">Disponível para Estágio</span><code>"</code></div>
+              <div class="runtime-line"><code>};</code></div>
+            </div>
+          </aside>
+        </div>
+        <div class="packet-flow" data-active-domain="" aria-label="Fluxo entre domínios técnicos e projetos">
+          <div class="flow-column flow-domains">
+            <h2 class="flow-heading">PACKET_FLOW <span>// DOMAINS</span></h2>
+            <button class="flow-item flow-domain" type="button" data-domain="fullstack" data-domains="fullstack">
+              <strong>01 // FULLSTACK_&amp;_DATA</strong><span>Backend, APIs &amp; Bancos</span><small>Python · Node.js · C# · MySQL · SQLite</small>
+            </button>
+            <button class="flow-item flow-domain" type="button" data-domain="security" data-domains="security">
+              <strong>02 // SEC_&amp;_NET_OPS</strong><span>Redes, IoT &amp; Hardening</span><small>Wireshark · Protocolos · Indústria 4.0</small>
+            </button>
+            <button class="flow-item flow-domain" type="button" data-domain="interface" data-domains="interface">
+              <strong>03 // INTERFACE_&amp;_3D</strong><span>Web Apps &amp; Visualização</span><small>JavaScript · HTML5 · CSS3 · Blender</small>
+            </button>
+          </div>
+          <svg class="flow-routes" viewBox="0 0 220 300" preserveAspectRatio="none" role="img" aria-label="Rotas animadas conectam domínios técnicos aos projetos">
+            <defs>
+              <path id="route-full-finance" d="M0 76 C100 76 100 76 220 76"></path>
+              <path id="route-full-factory" d="M0 76 C105 76 105 168 220 168"></path>
+              <path id="route-security-factory" d="M0 168 C96 168 96 168 220 168"></path>
+              <path id="route-interface-finance" d="M0 260 C102 260 102 76 220 76"></path>
+              <path id="route-interface-os" d="M0 260 C110 260 110 260 220 260"></path>
+            </defs>
+            <path class="flow-route" data-domains="fullstack" d="M0 76 C100 76 100 76 220 76"></path>
+            <path class="flow-route" data-domains="fullstack" d="M0 76 C105 76 105 168 220 168"></path>
+            <path class="flow-route" data-domains="security" d="M0 168 C96 168 96 168 220 168"></path>
+            <path class="flow-route" data-domains="interface" d="M0 260 C102 260 102 76 220 76"></path>
+            <path class="flow-route" data-domains="interface" d="M0 260 C110 260 110 260 220 260"></path>
+            <circle class="flow-packet" r="3" data-domains="fullstack"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#route-full-finance"></mpath></animateMotion></circle>
+            <circle class="flow-packet" r="3" data-domains="fullstack"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#route-full-factory"></mpath></animateMotion></circle>
+            <circle class="flow-packet" r="3" data-domains="security"><animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#route-security-factory"></mpath></animateMotion></circle>
+            <circle class="flow-packet" r="3" data-domains="interface"><animateMotion dur="5.2s" repeatCount="indefinite"><mpath href="#route-interface-finance"></mpath></animateMotion></circle>
+            <circle class="flow-packet" r="3" data-domains="interface"><animateMotion dur="3.8s" repeatCount="indefinite"><mpath href="#route-interface-os"></mpath></animateMotion></circle>
+          </svg>
+          <div class="flow-column flow-projects">
+            <h2 class="flow-heading">CONNECTED_PROJECTS <span>// TARGETS</span></h2>
+            <a class="flow-item flow-project" href="#project-techfinance" data-domains="fullstack interface">
+              <strong>SalonTech &amp; TechFinaces</strong><span>DEPLOYED // FINTECH &amp; SAAS</span><small>Gestão financeira e Getsão de Salão de Beleza</small>
+            </a>
+            <a class="flow-item flow-project" href="#projects" data-domains="fullstack security">
+              <strong>CyberDesk</strong><span>PROTOTYPE // IIOT &amp; SEC</span><small>Sistema desktop de gestão de ativos, incidentes e análise de riscos de segurança da informação.</small>
+            </a>
+            <a class="flow-item flow-project" href="#top" data-domains="interface">
+              <strong>NICOVERSE_OS</strong><span>SYSTEM // UI ARCHITECTURE</span><small>Interface tática interativa e modelagem 3D</small>
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
-    <section class="section" id="projetos" aria-labelledby="projects-heading">
-      <div class="section-heading"><p class="label">01 / PROJETOS</p><div><h2 id="projects-heading">Código com contexto.</h2><p>O problema, minha participação e as decisões técnicas.</p></div><span class="mono count">03 SELECIONADOS</span></div>
-      <div class="projects">
-        <article class="project"><div class="project-index mono">01 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">SalonTech2 <span>EM EQUIPE</span></div><h3>SalonTech 2.0</h3><p class="problem">Centralizar a operação de um salão e evitar conflitos nos agendamentos.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Participação no desenvolvimento do sistema web de gestão, integrando o trabalho de interface, aplicação e banco de dados no projeto acadêmico.</p></div><ul class="tags" aria-label="Tecnologias do SalonTech"><li>Node.js</li><li>Express</li><li>EJS</li><li>PostgreSQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>Renderização no servidor, autenticação por sessão e regras de integridade para os agendamentos.</p><a class="link" href="https://github.com/nicolasdanieldev/SalonTech2" aria-label="Código do SalonTech">Código <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><div class="project-index mono">02 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">CyberDesk <span>ACADÊMICO</span></div><h3>CyberDesk</h3><p class="problem">Relacionar incidentes de segurança aos ativos de TI e acompanhar suas prioridades.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Desenvolvimento da aplicação desktop, com cadastros, cálculo de risco e histórico de incidentes integrado ao MySQL.</p></div><ul class="tags" aria-label="Tecnologias do CyberDesk"><li>C#</li><li>.NET</li><li>Windows Forms</li><li>MySQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>Separação em camadas, consultas parametrizadas e transações para registrar mudanças de status.</p><a class="link" href="https://github.com/nicolasdanieldev/CyberDesk" aria-label="Código do CyberDesk">Código <span aria-hidden="true">↗</span></a></div></article>
-        <article class="project"><div class="project-index mono">03 <span>/ 2026</span></div><div class="project-main"><div class="repo-meta mono">tech-finances-v2 <span>FULL STACK</span></div><h3>TechFinances V2</h3><p class="problem">Organizar finanças pessoais com persistência e acesso separado por usuário.</p><div class="contribution"><span class="label">CONTRIBUIÇÃO</span><p>Evolução de um MVP com armazenamento local para uma aplicação com API, autenticação, banco relacional e exportação de relatórios.</p></div><ul class="tags" aria-label="Tecnologias do TechFinances"><li>JavaScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li></ul></div><div class="project-detail"><p class="label">ENGENHARIA</p><p>JWT, autenticação em dois fatores opcional e isolamento dos lançamentos por conta.</p><div class="project-links"><a class="link" href="https://github.com/nicolasdanieldev/tech-finances-v2" aria-label="Código do TechFinances">Código <span aria-hidden="true">↗</span></a><a class="link" href="https://tech-finances-v2.onrender.com/" aria-label="Demonstração do TechFinances">Demo <span aria-hidden="true">↗</span></a></div></div></article>
-      </div><div class="all-projects"><a class="link" href="https://github.com/nicolasdanieldev?tab=repositories">Todos os repositórios <span aria-hidden="true">↗</span></a></div>
+
+    <section class="section recruiter-brief" id="recruiterBrief" aria-labelledby="recruiter-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading">
+          <p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> cat profile/audit.log</p>
+          <h2 id="recruiter-title">Professional audit log</h2>
+          <p>Resumo verificável da formação, prática e direção profissional.</p>
+        </header>
+        <h3 class="audit-section-title" id="education-title">Educação</h3>
+        <div class="audit-layout">
+          <article class="audit-summary terminal-window reveal">
+            <div class="terminal-bar"><strong>recruiter_scan.json</strong><span>READ_ONLY</span></div>
+            <dl class="quick-facts">
+              <div><dt>objective</dt><dd>Meu objetivo é demonstrar minhas competências em cibersegurança por meio de projetos práticos, análises de vulnerabilidades e aplicação de boas práticas de proteção de sistemas, redes e dados, evidenciando minha capacidade de identificar riscos, propor soluções e contribuir para ambientes digitais mais seguros. E ser um profissional em Engenheiro De Inteligência Artificial e com uso cuidadoso de tecnologias emergentes.</dd></div>
+              <div><dt>education</dt><dd>ADS no Instituto Federal (IFSP) Campinas — conclusão prevista em 2027 / 2028.</dd></div>
+              <div><dt>evidence</dt><dd>Projetos pessoais e acadêmicos, e segurança em primeiro lugar</dd></div>
+              <div><dt>differential</dt><dd>Experiência do usuário combinada a validação, autorização e pensamento defensivo.</dd></div>
+            </dl>
+            <div class="audit-actions"><a class="btn btn-primary" href="#projects">run project_scan</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/nicolasdanielsantos/" target="_blank" rel="noopener noreferrer">linkedin://connect</a></div>
+          </article>
+          <ol class="audit-log audit-log--with-logos reveal" aria-label="Linha do tempo profissional">
+            <li>
+              <div class="audit-logo"><img src="assets/imgs/ifsp-logo.png" alt="Logo do Instituto Federal de São Paulo"></div>
+              <div class="audit-entry">
+                <div class="audit-entry-heading"><time datetime="2025">2025</time><strong>ADS_PROCESS_STARTED</strong></div>
+                <p>Ingresso em Análise e Desenvolvimento de Sistemas no IFSP Campinas.</p>
+              </div>
+            </li>
+            <li>
+              <div class="audit-logo"><img src="assets/imgs/etecap-logo.png" alt="Logo da ETECAP"></div>
+              <div class="audit-entry">
+                <div class="audit-entry-heading"><time datetime="2024">2024</time><strong>DEVELOPMENT_BASE_COMPLETED</strong></div>
+                <p>Formação técnica em Desenvolvimento de Sistemas com fundamentos de Web, Banco de Dados e Lógica de Programação.</p>
+              </div>
+            </li>
+            <li>
+              <div class="audit-logo"><img src="assets/imgs/security-studies-logo.png" alt="Logo dos estudos em segurança digital"></div>
+              <div class="audit-entry">
+                <div class="audit-entry-heading"><time datetime="2025">2025</time><strong>SECURITY_MODULE_ENABLED</strong></div>
+                <p>Estudos contínuos em segurança digital, OWASP e desenvolvimento seguro.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <section class="research-section" aria-labelledby="experience-title">
+          <h3 class="audit-section-title" id="experience-title">Experiência</h3>
+          <article class="research-card terminal-window reveal" aria-labelledby="research-title">
+            <div class="research-visual">
+              <img src="assets/imgs/llm-research.png" alt="Logos do ChatGPT e do Claude">
+            </div>
+            <div class="research-content">
+              <p class="research-kicker">Iniciação científica · projeto aprovado em novembro de 2026</p>
+              <h4 id="research-title">O custo da terceirização cognitiva</h4>
+              <p class="research-topic">Análise dos riscos de cibersegurança e da retenção de conhecimento no desenvolvimento de software assistido por LLMs por estudantes de graduação.</p>
+              <p>A pesquisa investigará como estudantes de graduação utilizam ferramentas de IA generativa, como ChatGPT, Claude e Gemini, para estudar, empreender e desenvolver software, além das motivações e possíveis relações de dependência nesse uso. O estudo abordará terceirização cognitiva, retenção de conhecimento, compreensão de LLMs e elaboração e avaliação de prompts.</p>
+              <p>Também analisará riscos de cibersegurança em projetos desenvolvidos com apoio de IA, como aplicações SaaS e sistemas que coletam dados reais, além da prática conhecida como “vibe coding”.</p>
+              <div class="research-meta">
+                <time datetime="2026-11">Aprovado · nov. 2026</time>
+                <time datetime="2027-02">Início previsto · fev. 2027</time>
+                <span>5º semestre</span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </div>
     </section>
-    <section class="section" id="nicoverse"><p class="label">ACERVO / NICOVERSE</p><h2>Nicoverse</h2><p>Explore as interfaces dos projetos e consulte meu perfil técnico.</p><div class="archive-grid"><figure><a href="./nicoverse/assets/projects/salontech.jpg"><img loading="lazy" src="./nicoverse/assets/projects/salontech.jpg" alt="Ampliar captura da interface de SalonTech"></a><figcaption>SalonTech</figcaption></figure>
-<figure><a href="./nicoverse/assets/projects/ecotrip.jpg"><img loading="lazy" src="./nicoverse/assets/projects/ecotrip.jpg" alt="Ampliar captura da interface de EcoTrip"></a><figcaption>EcoTrip</figcaption></figure>
-<figure><a href="./nicoverse/assets/projects/techfinance.png"><img loading="lazy" src="./nicoverse/assets/projects/techfinance.png" alt="Ampliar captura da interface de TechFinances"></a><figcaption>TechFinances</figcaption></figure>
-<figure><a href="./nicoverse/assets/projects/disparamotors.jpg"><img loading="lazy" src="./nicoverse/assets/projects/disparamotors.jpg" alt="Ampliar captura da interface de DisparaMotors"></a><figcaption>DisparaMotors</figcaption></figure></div><div class="social"><a class="link" href="./nicoverse/">Explorar Nicoverse ↗</a><a class="link" href="./nicoverse/assets/docs/recruiter_profile.md" download>Perfil técnico (PT) ↓</a><a class="link" href="./nicoverse/assets/docs/recruiter_profile.en.md" download>Technical profile (EN) ↓</a></div></section>
-<section class="section split" id="trajetoria" aria-labelledby="experience-heading"><div><p class="label">02 / TRAJETÓRIA</p><h2 id="experience-heading">Experiência<br>& formação.</h2><p class="section-note">Aprendizado aplicado em projetos acadêmicos e pesquisa.</p></div><div class="timeline">
-      <article><p class="date mono">EM ANDAMENTO</p><div><p class="label">PESQUISA</p><h3>Iniciação científica · IA</h3><p>Estudos em Python e LLMs, com interesse nos riscos de segurança e no uso de IA no desenvolvimento de software.</p></div></article>
-      <article><p class="date mono">CONCLUSÃO<br>PREVISTA / 2027</p><div><p class="label">IFSP · CÂMPUS CAMPINAS</p><h3>Análise e Desenvolvimento de Sistemas</h3><p>Graduação tecnológica com projetos em desenvolvimento web, programação orientada a objetos e bancos de dados.</p></div></article>
-      <article><p class="date mono">2026</p><div><p class="label">CERTIFICAÇÃO</p><h3>AWS Certified Cloud Practitioner</h3><p>Fundamentos de serviços, segurança e infraestrutura em nuvem AWS.</p></div></article>
-      <article><p class="date mono">2021</p><div><p class="label">MICROCAMP</p><h3>Formação técnica em Informática</h3><p>Base de formação em informática, anterior à graduação em ADS.</p></div></article>
-    </div></section>
-    <section class="section split" id="stack" aria-labelledby="stack-heading"><div><p class="label">03 / STACK TÉCNICA</p><h2 id="stack-heading">Ferramentas<br>por função.</h2><p class="section-note">Tecnologias utilizadas em projetos e estudos.</p></div><dl class="stack-list"><div><dt>Linguagens</dt><dd>Python · JavaScript · C# · Java · SQL · HTML · CSS</dd></div><div><dt>Frameworks & ferramentas</dt><dd>React · Node.js · Express · FastAPI · Windows Forms · Git</dd></div><div><dt>Infraestrutura / dados</dt><dd>PostgreSQL · MySQL · Prisma · Docker · AWS · Linux</dd></div><div><dt>Pesquisa & interesses</dt><dd>LLMs · Segurança de aplicações · APIs · Cloud Security</dd></div></dl></section>
-    <section class="contact" id="contato" aria-labelledby="contact-heading"><div><p class="label">04 / CONTATO</p><h2 id="contact-heading">Uma conversa<br>sobre o próximo passo.</h2><p>Busco estágio em desenvolvimento, segurança da informação ou cloud.</p></div><div class="contact-details"><a class="email link" href="mailto:nicolas.d.daniell@gmail.com">nicolas.d.daniell@gmail.com <span aria-hidden="true">↗</span></a><div class="copy-row"><button type="button" id="copy-email" hidden>Copiar e-mail</button><span id="copy-feedback" role="status" aria-live="polite"></span></div><div class="social"><a class="link" href="https://github.com/nicolasdanieldev">GitHub <span aria-hidden="true">↗</span></a><a class="link" href="https://www.linkedin.com/in/nicolasdanielsantos/">LinkedIn <span aria-hidden="true">↗</span></a></div></div></section>
+    <p class="sr-only" id="recruiterModeStatus" aria-live="polite"></p>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading">
+          <p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> cat projects.md</p>
+          <h2 id="projects-title">Builds orientados a problemas reais</h2>
+          <p>Cada registro conecta problema, solução, responsabilidade técnica e tecnologias empregadas.</p>
+        </header>
+        <div class="filter-console reveal">
+          <span class="filter-prompt">filter --category=</span>
+          <div class="filter-bar" role="group" aria-label="Filtrar projetos">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">all</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">fullstack</button>
+            <button class="filter-btn" type="button" data-filter="cyber" aria-pressed="false">security</button>
+            <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">ai_data</button>
+          </div>
+          <output class="filter-status" id="filterStatus" aria-live="polite">5 registros encontrados</output>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-project="salontech" data-category="fullstack cyber">
+            <div class="project-terminal-bar"><span>repo://salontech</span><b>STATUS::STABLE</b></div>
+            <div class="project-media"><img src="assets/projects/salontech.jpg" alt="Tela do sistema de gestão SalonTech" width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>ACADEMIC</span><span>TEAM_BUILD</span><span>FULLSTACK</span></div><h3>SalonTech</h3><p><strong>problem://</strong> salões dependem de planilhas, registros manuais e dados espalhados.</p><p><strong>solution://</strong> sistema web para centralizar clientes, funcionários, serviços e operação.</p><div class="case-grid"><div><strong>my_scope</strong><span>Interface, fluxo e integração de recursos.</span></div><div><strong>security</strong><span>Validação, autenticação e controle de acesso.</span></div></div><ul class="stack-list"><li>Node.JS</li><li>JavaScript</li><li>EJS</li><li>PostgreSQL</li><li>Render</li></ul><a class="repo-button" href="https://github.com/nicolasdanieldev/SalonTech2.git" target="_blank" rel="noopener noreferrer"><img class="repo-icon" src="icons/git_github.svg" alt="" width="18" height="18" aria-hidden="true">Ver Repositório</a></div>
+          </article>
+          <article class="project-card reveal" data-project="cyberdesk" data-category="security analysis cyber">
+            <div class="project-terminal-bar"><span>repo://cyberdesk</span><b>STATUS::STABLE</b></div>
+            <div class="project-media"><img src="assets/projects/cyberdesk.jpg" alt="Sistema desktop de gestão de ativos, incidentes e análise de riscos de segurança da informação." width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>ACADEMIC</span><span>TEAM_BUILD</span><span>SECURITY</span></div><h3>Cyberdesk</h3><p><strong>problem://</strong>controles dispersos dificultam relacionar incidentes aos equipamentos afetados, identificar prioridades e acompanhar a evolução dos atendimentos.</p><p><strong>solution://</strong> um sistema desktop integrado a um banco de dados relacional, com cadastros, consultas, histórico de status e relatórios gerenciais.</p><div class="case-grid"><div><strong>my_scope</strong><span> aplica validações no domínio, calcula riscos automaticamente e registra alterações de status com transações no MySQL.</span></div><div><strong>security</strong><span> classes de domínio, encapsulamento, propriedades, múltiplos construtores e métodos com responsabilidades definidas.</span></div></div><ul class="stack-list"><li>C# / .NET</li><li>MySQL</li><li>MySqlConnector</li><li>Visual Studio</li><li>Git / GitHub</li></ul><a class="repo-button" href="https://github.com/nicolasdanieldev/CyberDesk.git" target="_blank" rel="noopener noreferrer"><img class="repo-icon" src="icons/git_github.svg" alt="" width="18" height="18" aria-hidden="true">Ver Repositório</a></div>
+          </article>
+          <article class="project-card reveal" id="project-techfinance" data-project="techfinance" data-category="fullstack ai">
+            <div class="project-terminal-bar"><span>repo://techfinance</span><b>STATUS::DEPLOYED</b></div>
+            <div class="project-media"><img src="assets/projects/techfinance.png" alt="Dashboard financeiro do TechFinance" width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>PERSONAL</span><span>AI_DATA</span><span>FULLSTACK</span></div><h3>TechFinance</h3><p><strong>problem://</strong> falta de visibilidade sobre gastos, saldo e metas financeiras.</p><p><strong>solution://</strong> aplicação que transforma movimentações em dados organizados e acionáveis.</p><ul class="stack-list"><li>JavaScript</li><li>Node.js</li><li>REST API</li><li>PostgreSQL</li></ul><div class="project-actions"><a class="repo-button" href="https://tech-finances-v2.onrender.com/" target="_blank" rel="noopener noreferrer">Abrir projeto ↗</a><a class="repo-button secondary" href="https://github.com/nicolasdanieldev/tech-finances-v2" target="_blank" rel="noopener noreferrer"><img class="repo-icon" src="icons/git_github.svg" alt="" width="18" height="18" aria-hidden="true">Ver Repositório</a></div></div>
+          </article>
+          <article class="project-card reveal" data-project="ecotrip" data-category="fullstack ai">
+            <div class="project-terminal-bar"><span>repo://ecotrip</span><b>STATUS::DOCUMENTED</b></div>
+            <div class="project-media"><img src="assets/projects/ecotrip.jpg" alt="Calculadora de impacto ambiental EcoTrip" width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>SUSTAINABILITY</span><span>DATA_VIZ</span></div><h3>EcoTrip Impact Calculator</h3><p><strong>problem://</strong> impacto ambiental de rotas e transportes é difícil de visualizar.</p><p><strong>solution://</strong> calculadora comparativa que transforma emissões em informação compreensível.</p><ul class="stack-list"><li>JavaScript</li><li>Chart.js</li><li>Web Storage</li><li>HTML</li><li>CSS</li></ul><a class="repo-button" href="https://github.com/nicolasdanieldev/EcoTrip-Calculadora-Inteligente-de-Impacto-Ambiental" target="_blank" rel="noopener noreferrer"><img class="repo-icon" src="icons/git_github.svg" alt="" width="18" height="18" aria-hidden="true">Ver Repositório</a></div>
+          </article>
+          <article class="project-card reveal" data-project="disparamotors" data-category="fullstack cyber" data-recruiter-secondary>
+            <div class="project-terminal-bar"><span>repo://disparamotors</span><b class="status-warning">STATUS::BUILDING</b></div>
+            <div class="project-media"><img src="assets/projects/disparamotors.jpg" alt="Interface em desenvolvimento do DisparaMotors" width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>SAAS</span><span>WORK_IN_PROGRESS</span></div><h3>DisparaMotors</h3><p><strong>problem://</strong> vendedores precisam gerenciar anúncios e encontrar compradores com mais clareza.</p><p><strong>solution://</strong> plataforma para conectar as duas pontas e centralizar interações.</p><ul class="stack-list"><li>JavaScript</li><li>Node.js</li><li>FastAPI</li></ul><p class="development-status"><span aria-hidden="true">●</span> process_running — repositório ainda não publicado.</p></div>
+          </article>
+          <article class="project-card reveal" data-project="gestures" data-category="fullstack ai">
+            <div class="project-terminal-bar"><span>repo://ia-gestos</span><b>STATUS::PUBLISHED</b></div>
+            <div class="project-media"><img src="assets/gestos-ai-preview.png" alt="Interface da IA de reconhecimento de gestos com a mão" width="1200" height="675" loading="lazy" decoding="async"><span class="project-scanline" aria-hidden="true"></span></div>
+            <div class="project-content"><div class="project-kicker"><span>FIAP</span><span>TensorFlow</span><span>Python</span></div><h3>IA de Reconhecimento de Gestos com a Mão</h3><p><strong>objective://</strong> O objetivo central não foi programar uma IA do zero, mas entender na prática como um modelo aprende a partir de exemplos. Nesta versão, o projeto foi levado para um formato mais profissional, rodando localmente em Python com interface visual, suavização das predições e registro dos resultados.</p><ul class="stack-list"><li>OpenCV (WebCam)</li><li>Python 3.11</li></ul><a class="repo-button" href="https://github.com/nicolasdanieldev/desafio-ia-gestos-profissional" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório do projeto IA de Reconhecimento de Gestos com a Mão no GitHub"><img class="repo-icon" src="icons/git_github.svg" alt="" width="18" height="18" aria-hidden="true">Ver Repositório</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="lab" aria-labelledby="lab-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading">
+          <p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ./secure_dev_lab --interactive</p>
+          <h2 id="lab-title">Automated vulnerability sandbox</h2>
+          <p>Selecione uma ameaça para executar uma simulação segura de detecção, causa e mitigação.</p>
+        </header>
+        <div class="lab-layout">
+          <div class="scanner-control terminal-window reveal">
+            <div class="terminal-bar"><strong>scanner_control.panel</strong><span>INTERACTIVE</span></div>
+            <p class="scanner-label">SELECT_TEST_VECTOR:</p>
+            <div class="lab-buttons" role="group" aria-label="Escolher vulnerabilidade">
+              <button type="button" class="lab-btn active" data-risk="sql" aria-pressed="true" aria-controls="labOutput labFlow labAnalysis">[01] SQL_INJECTION</button>
+              <button type="button" class="lab-btn" data-risk="xss" aria-pressed="false" aria-controls="labOutput labFlow labAnalysis">[02] XSS</button>
+              <button type="button" class="lab-btn" data-risk="weak-password" aria-pressed="false" aria-controls="labOutput labFlow labAnalysis">[03] WEAK_AUTH</button>
+              <button type="button" class="lab-btn" data-risk="idor" aria-pressed="false" aria-controls="labOutput labFlow labAnalysis">[04] IDOR</button>
+            </div>
+            <dl class="scanner-manifest"><div><dt>engine</dt><dd>NicoGuard 2.7</dd></div><div><dt>mode</dt><dd>defensive_simulation</dd></div><div><dt>target</dt><dd>web_application</dd></div></dl>
+          </div>
+          <aside class="lab-console terminal-window reveal" aria-label="Resultado da análise de segurança">
+            <div class="terminal-bar console-header"><span>audit_stream.log</span><strong id="labSeverity">SEVERITY::HIGH</strong></div>
+            <ol class="lab-flow" id="labFlow" aria-label="Fluxo ilustrativo da ameaça selecionada">
+              <li>Usuário</li>
+              <li>Aplicação</li>
+              <li aria-current="step"><small>PONTO DE ATENÇÃO</small><strong id="labFlowStage">Consulta SQL</strong></li>
+              <li>Recurso</li>
+            </ol>
+            <pre id="labOutput" aria-live="polite" aria-atomic="true">[00:00:01] initializing scanner...
+[00:00:02] simulated request evaluated... OK
+[00:00:03] security checkpoint: QUERY_LAYER
+
+RISK_DETECTED :: A03_INJECTION
+SCAN_STATUS   :: ACTION_REQUIRED</pre>
+            <div class="log-stream" aria-hidden="true"><span>[INFO] TLS channel active</span><span>[WARN] anomalous request detected</span><span>[SYS] audit trail preserved</span></div>
+          </aside>
+        </div>
+        <div class="lab-analysis" id="labAnalysis" role="region" aria-label="Análise e recomendações">
+          <article class="lab-analysis-card">
+            <span>DETECTED_FINDING</span>
+            <p id="labFinding">Entrada não confiável alcança a camada de consulta.</p>
+          </article>
+          <article class="lab-analysis-card">
+            <span>ROOT_CAUSE</span>
+            <p id="labCause">A consulta é montada sem separar dados de instruções SQL.</p>
+          </article>
+          <article class="lab-analysis-card">
+            <span>POTENTIAL_IMPACT</span>
+            <p id="labImpact">A lógica da consulta pode ser alterada e expor ou modificar dados.</p>
+          </article>
+          <article class="lab-analysis-card">
+            <span>DEFENSIVE_FIX</span>
+            <ul id="labMitigation">
+              <li>Usar consultas parametrizadas.</li>
+              <li>Validar entradas conforme o contexto.</li>
+              <li>Aplicar privilégio mínimo ao banco.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-follow-up">
+          <a class="btn btn-secondary" id="labProjectLink" href="https://github.com/nicolasdanieldev/SalonTech2" target="_blank" rel="noopener noreferrer">Abrir repositório relacionado: SalonTech</a>
+          <p class="lab-safety-note">SIMULAÇÃO LOCAL E EDUCATIVA · Nenhuma solicitação é enviada a sistemas reais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading">
+          <p class="terminal-command"><span class="prompt-user">root@stack</span><span class="prompt-path">:~#</span> ls --all --maturity</p>
+          <h2 id="stack-title">Core competencies &amp; secure tech stack</h2>
+          <p>Ferramentas e tecnologias organizadas por contexto operacional e nível de maturidade.</p>
+        </header>
+        <div class="skills-terminal-grid">
+          <article class="skills-console-card reveal">
+            <div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=01</span></div>
+            <div class="skills-card-content"><h3>01/CORE_DEVELOPMENT</h3><div class="skills-flex-list">
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/html5.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">HTML5</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/css3.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">CSS3</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/javascript.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">JavaScript</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/java.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Java</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/c.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">C</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/typescript.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">TypeScript</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/react.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">React</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/python.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Python</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/csharp.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">C#</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/nodejs.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Node.js</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/sql.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">SQL</span></div>
+            </div></div>
+          </article>
+          <article class="skills-console-card reveal">
+            <div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=02</span></div>
+            <div class="skills-card-content"><h3>02/SECURITY_INFRA</h3><div class="skills-flex-list">
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/linux.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Linux</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/owasp.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">OWASP</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/docker.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Docker</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/git.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Git/GitHub</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/fastapi.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">FastAPI</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/auth_rbac.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Auth/RBAC</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/log_analysis.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Log Analysis</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/cloud.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Cloud</span></div>
+            </div></div>
+          </article>
+          <article class="skills-console-card exploring-console-card reveal">
+            <div class="card-terminal-bar"><span class="prompt-user">root@stack:~$</span> <span>ls --maturity=03</span></div>
+            <div class="skills-card-content"><h3>03/R&amp;D_EXPLORING</h3><div class="skills-flex-list">
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand skill-logo--aws" src="icons/brands/aws.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">AWS</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/azure.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Azure</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/genai.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">GenAI</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo skill-logo--brand" src="icons/brands/mongodb.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">MongoDB</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/machine_learning.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Machine Learning</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/power_bi.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">Power BI</span></div>
+              <div class="skill-micro-card"><span class="skill-icon-wrap"><img class="animated-icon skill-logo" src="icons/iot_aiot.svg" alt="" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true"></span><span class="skill-label">IoT/AIoT</span></div>
+            </div></div>
+          </article>
+          <article class="skills-console-card language-console-card reveal">
+            <div class="card-terminal-bar"><span class="prompt-user">root@languages:~$</span> <span>cat proficiency.json</span></div>
+            <div class="skills-card-content"><h3>04/LANGUAGES</h3><div class="skills-flex-list language-skills-list">
+              <div class="skill-micro-card language-skill-card">
+                <span class="language-flag-wrap"><img class="language-flag" src="assets/flags/gb.png" alt="" width="48" height="36" loading="lazy" decoding="async" aria-hidden="true"></span>
+                <span class="skill-label">Inglês</span>
+                <span class="language-level"><strong>B1</strong> // Intermediário</span>
+              </div>
+              <div class="skill-micro-card language-skill-card">
+                <span class="language-flag-wrap"><img class="language-flag" src="assets/flags/es.png" alt="" width="48" height="36" loading="lazy" decoding="async" aria-hidden="true"></span>
+                <span class="skill-label">Espanhol</span>
+                <span class="language-level"><strong>Básico</strong> // Em desenvolvimento</span>
+              </div>
+              <div class="skill-micro-card language-skill-card">
+                <span class="language-flag-wrap"><img class="language-flag" src="assets/flags/br.png" alt="" width="48" height="36" loading="lazy" decoding="async" aria-hidden="true"></span>
+                <span class="skill-label">Português</span>
+                <span class="language-level"><strong>Nativo</strong> // Fluente</span>
+              </div>
+            </div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ls credentials/ --verify</p><h2 id="certifications-title">Verified learning vault</h2><p>Formações e certificações que sustentam a prática apresentada nos projetos.</p></header>
+        <div class="credential-grid">
+          <article class="credential-card credential-card--featured reveal"><div class="credential-img-container"><img src="assets/imgs/1773960733934.jpg" alt="Comprovante AWS Certified Cloud Practitioner com identificadores sensíveis ocultados" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;AWS_CERT&gt;</span></div></div><div class="credential-info"><span>AWS // CERTIFIED</span><h3>AWS Certified Cloud Practitioner</h3><p>Fundamentos de nuvem, segurança, arquitetura, custos e responsabilidade compartilhada.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/1768344085828.jpg" alt="Certificado FIAP Cloud Fundamentals" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;CLOUD_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Soluções Tecnológicas</h3><p>IA, blockchain, VR/AR e IoT.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/1751591852262.jpg" alt="Certificado FIAP Python Development" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;PYTHON_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Python Development</h3><p>Python, estruturas de dados, lógica e automação.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/1779562055342.jpg" alt="Certificado SENAI Segurança Cibernética" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;SECURITY_CERT&gt;</span></div></div><div class="credential-info"><span>SENAI // COMPLETED</span><h3>Segurança Cibernética</h3><p>Ameaças comuns, boas práticas digitais e proteção de dados.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/senai-cybersecurity-redacted.webp" alt="Certificado SENAI Cibernética com documento pessoal ocultado" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;CIBERNETIC_CERT&gt;</span></div></div><div class="credential-info"><span>SENAI // COMPLETED</span><h3>Segurança Cibernética</h3><p>Fundamentos de engenharia social, prevenção contra vírus e segurança digital.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/ifrs-security-redacted.webp" alt="Certificado de Segurança da Informação com documento pessoal ocultado" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;SECURITY_CERT&gt;</span></div></div><div class="credential-info"><span>IFRS // COMPLETED</span><h3>Segurança da Informação</h3><p>Aprofundamento em fundamentos e práticas de segurança da informação.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/1770398786890.jpg" alt="Certificado FIAP Big Data e Analytics" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;ANALYTICS_CERT&gt;</span></div></div><div class="credential-info"><span>FIAP // COMPLETED</span><h3>Big Data &amp; Analytics</h3><p>Governança, NoSQL, machine learning e análise avançada.</p></div></article>
+          <article class="credential-card reveal"><div class="credential-img-container"><img src="assets/imgs/1773751175187.jpg" alt="Certificado Rocketseat NLW Operator" class="credential-img" loading="lazy" data-cert-image><div class="credential-fallback-badge"><span class="cyber-glyph">&lt;FULL-STACK_CERT&gt;</span></div></div><div class="credential-info"><span>ROCKETSEAT // COMPLETED</span><h3>Full Stack</h3><p>Desenvolvimento de um projeto completo durante a NLW Operator.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="container"><header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">root@nicoverse</span><span class="prompt-path">:~#</span> ./metrics --summary</p><h2 id="results-title">System metrics</h2><p>Indicadores objetivos conectados à trajetória e aos projetos públicos.</p></header><div class="results-grid"><a class="result-card reveal" href="https://github.com/nicolasdanieldev/Agro-Mind---Hackaton" target="_blank" rel="noopener noreferrer" aria-label="Ver evidência do Hackathon Show Rural Coopavel no GitHub"><span>METRIC_01</span><strong>8+</strong><p>Projetos pessoais e acadêmicos</p></a><a class="result-card reveal" href="https://github.com/nicolasdanieldev?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Ver projetos públicos de Nicolas Daniel no GitHub"><span>METRIC_02</span><strong>3 Áreas</strong><p>IA Engineer, Data analystic e Cybersecurity</p></a><article class="result-card reveal"><span>METRIC_03</span><strong>Bolsa Científica</strong><p>Estudos sobre vulnerabilidades com a IA.</p></article><article class="result-card reveal"><span>METRIC_04</span><strong>Instituto Fedral (IFSP)</strong><p>ADS — Campinas</p></article></div></div>
+    </section>
+
+    <section class="section contact alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-heading reveal terminal-heading"><p class="terminal-command"><span class="prompt-user">guest@nicoverse</span><span class="prompt-path">:~$</span> ./encrypted_mailer</p><h2 id="contact-title">Open a secure channel</h2><p>Disponível para oportunidades de estágio, projetos acadêmicos e colaboração em desenvolvimento.</p></header>
+        <div class="contact-layout">
+          <div class="contact-copy terminal-window reveal"><div class="terminal-bar"><strong>connection_manifest</strong><span>TLS_1.3</span></div><dl class="contact-points"><div><dt>destination</dt><dd><a href="mailto:nicolas.d.daniell@gmail.com">nicolas.d.daniell@gmail.com</a></dd></div><div><dt>network</dt><dd><a href="https://www.linkedin.com/in/nicolasdanielsantos" target="_blank" rel="noopener noreferrer">linkedin/nicolasdanielsantos</a></dd></div><div><dt>repository</dt><dd><a href="https://github.com/nicolasdanieldev" target="_blank" rel="noopener noreferrer">github/nicolasdanieldev</a></dd></div><div><dt>location</dt><dd>Campinas_SP_BR</dd></div></dl><button class="copy-email" type="button" data-email="nicolas.d.daniell@gmail.com">copy --email</button><p class="copy-status sr-only" aria-live="polite"></p></div>
+          <div class="contact-card terminal-window reveal">
+            <div class="terminal-bar"><strong>compose_message.enc</strong><span class="encryption-status"><i aria-hidden="true"></i> ENCRYPTION_READY</span></div>
+            <form class="contact-form" action="https://formspree.io/f/xovogjdk" method="POST" accept-charset="UTF-8">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot">
+              <div class="contact-intents form-field--wide">
+                <p class="contact-intents-label" id="contactIntentLabel" data-i18n="contactIntentLabel">Escolha um tema para começar:</p>
+                <div class="contact-intent-options" role="group" aria-labelledby="contactIntentLabel">
+                  <button class="contact-intent" type="button" data-contact-intent="internship" aria-pressed="false" data-i18n="contactIntentInternship">Estágio</button>
+                  <button class="contact-intent" type="button" data-contact-intent="project" aria-pressed="false" data-i18n="contactIntentProject">Projeto</button>
+                  <button class="contact-intent" type="button" data-contact-intent="collaboration" aria-pressed="false" data-i18n="contactIntentCollaboration">Colaboração</button>
+                  <button class="contact-intent" type="button" data-contact-intent="research" aria-pressed="false" data-i18n="contactIntentResearch">Pesquisa</button>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="contactName">[identity]</label>
+                <input id="contactName" type="text" name="name" required minlength="2" maxlength="80" autocomplete="name" autocapitalize="words" placeholder="seu nome" aria-describedby="contactNameError" aria-invalid="false">
+                <p class="field-error" id="contactNameError" aria-live="polite"></p>
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">[return_address]</label>
+                <input id="contactEmail" type="email" name="email" required maxlength="254" autocomplete="email" autocapitalize="none" spellcheck="false" inputmode="email" placeholder="email@dominio.com" aria-describedby="contactEmailError" aria-invalid="false">
+                <p class="field-error" id="contactEmailError" aria-live="polite"></p>
+              </div>
+              <div class="form-field form-field--wide">
+                <label for="contactSubject">[subject]</label>
+                <input id="contactSubject" type="text" name="subject" required minlength="5" maxlength="120" placeholder="oportunidade, projeto ou colaboração" aria-describedby="contactSubjectError" aria-invalid="false">
+                <p class="field-error" id="contactSubjectError" aria-live="polite"></p>
+              </div>
+              <div class="form-field form-field--wide">
+                <label for="contactMessage"><span>[payload]</span><span class="field-counter" data-message-count>0/2000</span></label>
+                <textarea id="contactMessage" name="message" required minlength="20" maxlength="2000" spellcheck="true" placeholder="Conte o contexto, seu objetivo e qual seria o próximo passo ideal..." aria-describedby="contactMessageError messageBrief" aria-invalid="false"></textarea>
+                <p class="field-error" id="contactMessageError" aria-live="polite"></p>
+              </div>
+              <div class="form-security-check" aria-labelledby="preflightTitle">
+                <div class="preflight-heading"><span id="preflightTitle">preflight_validation</span><strong data-form-readiness aria-live="polite">0/4 CORRETOS</strong></div>
+                <ul class="preflight-list" aria-label="Validação dos campos">
+                  <li data-check="name"><i aria-hidden="true"></i><span>identity</span><b data-check-state>PENDENTE</b></li>
+                  <li data-check="email"><i aria-hidden="true"></i><span>return_address</span><b data-check-state>PENDENTE</b></li>
+                  <li data-check="subject"><i aria-hidden="true"></i><span>subject</span><b data-check-state>PENDENTE</b></li>
+                  <li data-check="message"><i aria-hidden="true"></i><span>payload</span><b data-check-state>PENDENTE</b></li>
+                </ul>
+                <p id="messageBrief">brief_hint:// contexto + objetivo + próximo passo ajudam a construir uma resposta mais útil.</p>
+              </div>
+              <p class="form-privacy">privacy_notice:// dados processados pelo Formspree apenas para responder ao contato.</p>
+              <button class="form-submit" type="submit">encrypt_and_send ↗</button>
+              <p class="form-status" aria-live="polite" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="container footer mono"><span>© <span id="year">2026</span> NICOLAS DANIEL SANTOS</span><span>CAMPINAS, BR</span><a class="link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a></footer>
+
+  <dialog class="certificate-dialog" id="certificateDialog" aria-labelledby="certificateDialogTitle">
+    <div class="certificate-viewer-shell">
+      <header class="certificate-viewer-toolbar">
+        <div><strong id="certificateDialogTitle">certificate_preview</strong><span data-certificate-title></span></div>
+        <button class="certificate-viewer-close" type="button" aria-label="Fechar certificado">&times;</button>
+      </header>
+      <div class="certificate-viewer-stage">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" data-certificate-preview>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="readme-dialog" id="recruiterProfileDialog" aria-labelledby="recruiterProfileTitle">
+    <div class="readme-shell">
+      <header class="readme-toolbar">
+        <div class="readme-file-identity">
+          <span class="readme-file-icon" aria-hidden="true">MD</span>
+          <span><strong id="recruiterProfileTitle">recruiter_profile.md</strong><small>profile/readme</small></span>
+        </div>
+        <div class="readme-toolbar-actions">
+          <div class="readme-tabs" role="tablist" aria-label="Modo de visualização">
+            <button class="readme-tab active" id="recruiterProfilePreviewTab" type="button" role="tab" aria-selected="true" aria-controls="recruiterProfilePreview" data-readme-view="preview">Preview</button>
+            <button class="readme-tab" id="recruiterProfileRawTab" type="button" role="tab" aria-selected="false" aria-controls="recruiterProfileRaw" data-readme-view="raw">Raw</button>
+          </div>
+          <a class="readme-download" href="assets/docs/recruiter_profile.md" download>download .md</a>
+          <button class="readme-close" type="button" aria-label="Fechar recruiter_profile.md">&times;</button>
+        </div>
+      </header>
+      <div class="readme-status" role="status" aria-live="polite">
+        <span><i aria-hidden="true"></i> FILE_VERIFIED</span>
+        <span data-readme-meta>loading profile...</span>
+      </div>
+      <div class="readme-layout">
+        <nav class="readme-toc" aria-label="Índice do perfil profissional">
+          <strong>ON_THIS_PAGE</strong>
+          <div data-readme-toc><span>indexing...</span></div>
+        </nav>
+        <article class="markdown-body" id="recruiterProfilePreview" role="tabpanel" tabindex="0" aria-labelledby="recruiterProfilePreviewTab" data-readme-preview>
+          <p class="readme-loading">rendering recruiter_profile.md...</p>
+        </article>
+        <pre class="markdown-raw" id="recruiterProfileRaw" role="tabpanel" tabindex="0" aria-labelledby="recruiterProfileRawTab" hidden><code data-readme-raw></code></pre>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p class="footer-signature"><span>© 2026 Nicolas Daniel Santos</span><small>NICOVERSE_OS // SESSION_ACTIVE</small></p>
+      <div class="footer-actions">
+        <a class="footer-action footer-github" href="https://github.com/nicolasdanieldev" target="_blank" rel="noopener noreferrer" aria-label="Abrir perfil de Nicolas Daniel no GitHub">
+          <img class="footer-github-icon" src="icons/github.svg" alt="" width="24" height="24" aria-hidden="true">
+          <span><strong>GitHub</strong><small>@nicolasdanieldev</small></span>
+        </a>
+        <a class="footer-action footer-top" href="#top" aria-label="Voltar ao topo">
+          <span class="footer-top-icon" aria-hidden="true">↑</span>
+          <span><strong class="footer-top-label">Voltar ao topo</strong><small>cd /top</small></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <!-- OVERLAY DE CONEXÃO OFF-LINE -->
+  <div id="network-guard-modal" class="network-guard-modal" hidden role="alertdialog" aria-modal="true" aria-labelledby="net-guard-title" aria-describedby="net-guard-description">
+    <div class="net-guard-content" tabindex="-1">
+      <div class="net-guard-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="pulse-icon">
+          <path d="M1 1l22 22M16.72 11.06A10.94 10.94 0 0119 12.55M5 12.55a10.94 10.94 0 015.17-2.39M10.71 5.05A16 16 0 0122.58 9M1.42 9a15.91 15.91 0 014.7-3.16M8.53 16.11a6 6 0 016.95 0M12 20h.01"/>
+        </svg>
+      </div>
+      <span class="net-alert-badge">[CONNECTION_SEVERED]</span>
+      <h2 id="net-guard-title">REDE INDISPONÍVEL // SYSTEM OFFLINE</h2>
+      <p id="net-guard-description">O portfólio NicoVerse requer uma conexão ativa com a internet para sincronizar módulos de dados e validar regras de segurança.</p>
+      <div class="net-status-box" aria-live="assertive">
+        <span>STATUS: <strong id="net-status-label" class="offline-text">DISCONNECTED</strong></span>
+        <span id="net-reconnect-label" class="ping-loader">Aguardando reconexão...</span>
+      </div>
+    </div>
+  </div>
+  <script src="i18n.js" defer></script>
+  <script src="network-guard.js" defer></script>
+  <script src="index.js" defer></script>
 </body>
 </html>
