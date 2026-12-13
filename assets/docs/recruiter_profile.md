@@ -79,6 +79,19 @@ Tenho maior interesse em oportunidades de **Desenvolvimento de Software, Full St
 
 ---
 
+## Experiência Profissional
+
+### Hospital Santa Tereza — Jovem Aprendiz
+
+**Maio de 2025 — Atual**
+
+- Apoio às atividades administrativas, técnicas e operacionais do setor.
+- Atendimento e acompanhamento de solicitações internas.
+- Suporte à manutenção e ao funcionamento de equipamentos tecnológicos.
+- Uso de ferramentas digitais para organizar e acompanhar informações.
+
+---
+
 ## Projetos em Destaque
 
 ### Nicoverse — Portfólio Profissional

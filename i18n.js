@@ -14,6 +14,8 @@
       loaderProgressLabel: 'Progresso da inicialização',
       lattesCv: 'Meu Currículo Lattes',
       lattesCvLabel: 'Abrir meu Currículo Lattes em nova aba',
+      resume: 'Ver meu currículo',
+      resumeLabel: 'Abrir meu currículo em PDF em nova aba',
       brandHome: 'NICOVERSE_OS — voltar ao início',
       languageControl: 'Idioma',
       mainNavigation: 'Navegação principal',
@@ -92,6 +94,8 @@
       loaderProgressLabel: 'Startup progress',
       lattesCv: 'My Lattes CV',
       lattesCvLabel: 'Open my Lattes CV in a new tab',
+      resume: 'View my résumé',
+      resumeLabel: 'Open my résumé PDF in a new tab',
       brandHome: 'NICOVERSE_OS — return to home',
       languageControl: 'Language',
       mainNavigation: 'Main navigation',
@@ -160,6 +164,15 @@
 
   // Source-based entries preserve inline markup and terminal commands in the HTML.
   const content = [
+    ['Logo do Hospital Santa Tereza', 'Hospital Santa Tereza logo'],
+    ['Experiência profissional · Jovem Aprendiz', 'Professional experience · Young Apprentice'],
+    ['Jovem Aprendiz · apoio administrativo e suporte tecnológico', 'Young Apprentice · administrative and technology support'],
+    ['Apoio às atividades administrativas, técnicas e operacionais do setor.', "Support the department's administrative, technical, and operational activities."],
+    ['Atendimento e acompanhamento de solicitações internas.', 'Handle and follow up on internal requests.'],
+    ['Suporte à manutenção e ao funcionamento de equipamentos tecnológicos.', 'Assist with the maintenance and operation of technology equipment.'],
+    ['Uso de ferramentas digitais para organizar e acompanhar informações.', 'Use digital tools to organize and track information.'],
+    ['Maio de 2025 — Atual', 'May 2025 — Present'],
+    ['Projeto de pesquisa aprovado: O custo da terceirização cognitiva', 'Approved research project: The cost of cognitive outsourcing'],
     ['Graduando em Análise e Desenvolvimento de Sistemas no IFSP Campinas, com foco em engenharia de IA, análise de dados e cibersegurança. Desenvolvo aplicações, APIs e plataformas orientadas a dados, estudando LLMs e o uso de APIs da Anthropic e da OpenAI.', 'Systems Analysis and Development undergraduate at IFSP Campinas, focused on AI engineering, data analysis, and cybersecurity. I build applications, APIs, and data-driven platforms while studying LLMs and the use of Anthropic and OpenAI APIs.'],
     ['Projeto de Iniciação Científica aprovado em novembro de 2026, com início previsto para fevereiro de 2027. A pesquisa investiga terceirização cognitiva, retenção de conhecimento e riscos de cibersegurança no desenvolvimento de software assistido por LLMs.', 'Undergraduate research project approved in November 2026, with an expected start in February 2027. The research investigates cognitive outsourcing, knowledge retention, and cybersecurity risks in LLM-assisted software development.'],
     ['Disponível para estágio em desenvolvimento de software, soluções digitais ou cibersegurança. Formação técnica em Desenvolvimento de Sistemas e graduação em ADS no IFSP Campinas, com conclusão prevista em 2027 / 2028. Inglês intermediário B1.', 'Available for internships in software development, digital solutions, or cybersecurity. Technical qualification in Systems Development and a Systems Analysis and Development degree in progress at IFSP Campinas, with expected completion in 2027 / 2028. Intermediate English B1.'],

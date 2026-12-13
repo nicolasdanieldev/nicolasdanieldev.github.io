@@ -79,6 +79,19 @@ I am particularly interested in **Software Development, Full Stack, Cybersecurit
 
 ---
 
+## Professional Experience
+
+### Hospital Santa Tereza — Young Apprentice
+
+**May 2025 — Present**
+
+- Support the department's administrative, technical, and operational activities.
+- Handle and follow up on internal requests.
+- Assist with the maintenance and operation of technology equipment.
+- Use digital tools to organize and track information.
+
+---
+
 ## Featured Projects
 
 ### Nicoverse — Professional Portfolio

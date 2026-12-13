@@ -1077,6 +1077,10 @@ meter::-moz-meter-bar {
   overflow: hidden;
 }
 
+.research-card + .research-card {
+  margin-top: 18px;
+}
+
 .research-visual {
   position: relative;
   min-height: 330px;
@@ -1094,6 +1098,23 @@ meter::-moz-meter-bar {
   padding: 10px;
   object-fit: contain;
   object-position: center;
+}
+
+.research-visual--hospital {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  padding: 24px;
+  background: #fff;
+}
+
+.research-visual--hospital img {
+  position: static;
+  width: min(100%, 300px);
+  height: auto;
+  max-height: 190px;
+  padding: 0;
+  object-fit: contain;
 }
 
 .research-content {
@@ -1131,6 +1152,21 @@ meter::-moz-meter-bar {
   color: var(--cyan);
   font-size: .92rem;
   font-weight: 600;
+}
+
+.experience-responsibilities {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding-left: 20px;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: .88rem;
+  line-height: 1.6;
+}
+
+.experience-responsibilities li::marker {
+  color: var(--green);
 }
 
 .research-meta {
@@ -3303,6 +3339,16 @@ body.recruiter-mode .credential-info p {
     border-bottom: 1px solid var(--line);
   }
 
+  .research-visual--hospital {
+    aspect-ratio: 16 / 9;
+    padding: 18px;
+  }
+
+  .research-visual--hospital img {
+    width: min(76%, 280px);
+    max-height: 150px;
+  }
+
   .projects-grid {
     grid-template-columns: 1fr;
   }
@@ -4287,33 +4333,32 @@ html.light .hero .btn-ghost {
   transform: scale(1.08) rotate(2deg);
 }
 
-.loader-overlay-grid,
+.loader-atmosphere,
 .loader-scanline {
   position: absolute;
   inset: 0;
   pointer-events: none;
 }
 
-.loader-overlay-grid {
+.loader-atmosphere {
   background-image:
-    radial-gradient(ellipse at 50% 48%, color-mix(in srgb, var(--accent-primary) 9%, transparent), transparent 48%),
-    linear-gradient(color-mix(in srgb, var(--accent-primary) 8%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--accent-primary) 8%, transparent) 1px, transparent 1px);
-  background-size: auto, 34px 34px, 34px 34px;
-  mask-image: radial-gradient(ellipse at center, #000 15%, transparent 82%);
+    radial-gradient(ellipse 42% 52% at 15% 18%, color-mix(in srgb, var(--accent-primary) 14%, transparent), transparent 76%),
+    radial-gradient(ellipse 38% 46% at 86% 30%, color-mix(in srgb, var(--accent-secondary) 11%, transparent), transparent 78%),
+    radial-gradient(ellipse 55% 40% at 56% 100%, color-mix(in srgb, var(--accent-primary) 5%, transparent), transparent 82%);
+  animation: loaderAtmosphereDrift 18s ease-in-out infinite alternate;
 }
 
 .loader-scanline {
-  background: repeating-linear-gradient(to bottom, transparent 0 5px, color-mix(in srgb, var(--accent-primary) 2%, transparent) 5px 6px);
+  overflow: hidden;
 }
 
 .loader-scanline::after {
   position: absolute;
-  inset: -10% 0 auto;
-  height: 12%;
+  inset: -24% 0 auto;
+  height: 20%;
   content: "";
-  background: linear-gradient(transparent, color-mix(in srgb, var(--accent-secondary) 18%, transparent), transparent);
-  animation: loaderScan 2.4s linear infinite;
+  background: linear-gradient(transparent, color-mix(in srgb, var(--accent-secondary) 9%, transparent), transparent);
+  animation: loaderScan 5.2s ease-in-out infinite;
 }
 
 .loader-container {
@@ -4623,6 +4668,11 @@ html.light .hero .btn-ghost {
   to { transform: translateY(1000%); }
 }
 
+@keyframes loaderAtmosphereDrift {
+  from { transform: scale(1) rotate(0); }
+  to { transform: scale(1.12) rotate(2deg); }
+}
+
 @keyframes loaderPanelEnter {
   from { opacity: 0; transform: translateY(26px) scale(.94); filter: blur(8px); }
   to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
@@ -4846,6 +4896,7 @@ html.light .hero .btn-ghost {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .loader-atmosphere,
   .loader-scanline::after,
   .loader-glitch-title::before,
   .loader-glitch-title::after,
