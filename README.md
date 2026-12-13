@@ -23,3 +23,7 @@ Os endereços `?lang=pt` e `?lang=en` abrem cada idioma diretamente. O formulár
 Envie as alterações dos arquivos para `main`. O GitHub Pages publica a atualização automaticamente. Consulte a aba Actions para acompanhar a implantação.
 
 A rota anterior `/nicoverse/` encaminha para a página principal, preservando parâmetros e âncoras.
+
+## Direitos autorais
+
+© 2026 Nicolas Daniel Santos. Todos os direitos reservados sobre o código e o conteúdo autoral deste portfólio. A republicação ou reutilização exige autorização, salvo nos casos permitidos por lei. Materiais de terceiros seguem suas próprias licenças.
