@@ -8,42 +8,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0e14">
   <meta name="robots" content="noindex, follow">
-  <title>404 // BREACH ALERT — NicoVerse</title>
+  <title>404 // DESTINO NÃO ENCONTRADO — NicoVerse</title>
   <script src="theme-init.js"></script>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="icon" href="nicoverse-mark-96.webp" type="image/webp">
   <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
   <link rel="stylesheet" href="index.css">
 </head>
 <body class="error-body page-404">
-  <main class="error-container">
-    <section class="error-card" aria-labelledby="error-title">
-      <div class="error-topbar">
-        <span class="alert-tag">[CRITICAL_WARN // ERR_404]</span>
-        <span class="status-code">STATUS: 404_NOT_FOUND</span>
+  <main class="error-stage">
+    <div class="error-aurora" aria-hidden="true"></div>
+    <div class="error-container">
+      <header class="error-brandline">
+        <a class="error-brand" href="/" aria-label="NicoVerse — voltar ao início">
+          <img src="nicoverse-mark-96.webp" alt="" width="42" height="42">
+          <span><strong>NICOLAS DANIEL SANTOS</strong><small>FULL_STACK / CYBERSECURITY</small></span>
+        </a>
+        <div class="error-header-controls">
+          <div class="language-switch error-language-switch" role="group" aria-label="Idioma">
+            <button class="language-option error-language-option active" type="button" data-language="pt" aria-pressed="true" aria-label="Português">PT</button>
+            <button class="language-option error-language-option" type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+          </div>
+          <span class="error-live-status"><i aria-hidden="true"></i> SYSTEM // ONLINE</span>
+        </div>
+      </header>
+
+      <div class="error-topline">
+        <strong><i aria-hidden="true"></i> ROUTE MONITOR <span>//</span> NICO-VERSE MAINFRAME</strong>
+        <span>NODE: CAMPINAS_SP <b>|</b> STATUS: <em>404_NOT_FOUND</em></span>
       </div>
-      <div class="error-content">
-        <p class="error-code-title" aria-hidden="true">404</p>
-        <h1 class="error-subtitle" id="error-title">BREACH ALERT: ROUTE_UNREACHABLE</h1>
-        <p class="error-description">O nó ou rota solicitada não existe na tabela de endereçamento do NicoVerse Mainframe. O recurso pode ter sido movido, renomeado ou bloqueado por diretivas de segurança.</p>
 
-        <div class="error-terminal" id="diagnostic-terminal" aria-live="polite" aria-label="Saída do diagnóstico">
-          <p><span class="prompt">root@nicoverse:~$</span> analyze_request --target=current_url</p>
-          <p class="term-response">[WARN] Destination URI status: UNKNOWN_HOST</p>
-          <p class="term-response">[INFO] Recommended action: Reroute traffic to home node.</p>
+      <section class="error-card" aria-labelledby="error-title">
+        <div class="error-content">
+          <div class="error-copy">
+            <p class="error-telemetry"><span>[SYS.ALERT :: ROUTE_UNREACHABLE]</span><span>[HTTP_STATUS :: 404]</span></p>
+            <p class="error-code-title" aria-hidden="true">404</p>
+            <h1 class="error-subtitle" id="error-title"><span data-i18n="heading">DESTINO NÃO ENCONTRADO</span><span aria-hidden="true">//</span></h1>
+            <p class="error-description" data-i18n="description">A rota solicitada não está disponível no NicoVerse Mainframe. Ela pode ter sido movida, renomeada ou não existir.</p>
+            <div class="error-actions">
+              <a class="btn btn-primary" href="/"><span aria-hidden="true">$</span> <span data-i18n="homeLink">voltar_ao_início</span></a>
+              <button id="history-back" type="button" class="btn btn-secondary"><span aria-hidden="true">←</span> <span data-i18n="backLink">página_anterior</span></button>
+            </div>
+          </div>
+          <div class="error-radar" aria-hidden="true">
+            <div class="radar-ring radar-ring--outer"></div>
+            <div class="radar-ring radar-ring--middle"></div>
+            <div class="radar-ring radar-ring--inner"></div>
+            <div class="radar-sweep"></div>
+            <div class="radar-center"><img src="nicoverse-mark-96.webp" alt="" width="72" height="72"></div>
+            <span class="radar-coordinate radar-coordinate--top">0x404 // LOST</span>
+            <span class="radar-coordinate radar-coordinate--bottom">SIGNAL NOT FOUND</span>
+            <i class="radar-point radar-point--one"></i>
+            <i class="radar-point radar-point--two"></i>
+          </div>
         </div>
 
-        <div class="diagnostic-actions" aria-label="Comandos de diagnóstico">
-          <button class="diagnostic-command" type="button" data-diagnostic="ping">run ping --target=home</button>
-          <button class="diagnostic-command" type="button" data-diagnostic="trace">run traceroute</button>
-          <button class="diagnostic-command" type="button" data-diagnostic="home">run return_to_base</button>
+        <div class="error-console">
+          <div class="error-console-bar">
+            <span class="error-console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <strong>route_diagnostics.log</strong>
+            <span>READ_ONLY // LIVE</span>
+          </div>
+          <div class="error-terminal" id="diagnostic-terminal" aria-live="polite" aria-label="Saída do diagnóstico">
+            <p><span class="prompt">nicolas@nicoverse:~$</span> analyze_request --target=current_url</p>
+            <p class="term-response"><span>[WARN]</span> <span data-i18n="warnUnknown">Destination URI status: UNKNOWN_ROUTE</span></p>
+            <p class="term-response"><span>[INFO]</span> <span data-i18n="recommendedAction">Recommended action: reroute traffic to home node.</span></p>
+          </div>
+          <div class="diagnostic-actions" aria-label="Comandos de diagnóstico">
+            <button class="diagnostic-command" type="button" data-diagnostic="ping"><span aria-hidden="true">$</span> ping --target=home</button>
+            <button class="diagnostic-command" type="button" data-diagnostic="trace"><span aria-hidden="true">$</span> traceroute</button>
+            <button class="diagnostic-command" type="button" data-diagnostic="home"><span aria-hidden="true">$</span> return_to_base</button>
+          </div>
         </div>
-
-        <div class="error-actions">
-          <a class='btn btn-primary' href='/'>&lt;/&gt; RETORNAR AO MAINFRAME</a>
-          <button id="history-back" type="button" class="btn btn-secondary">[←] VOLTAR AO PASSO ANTERIOR</button>
-        </div>
-      </div>
-    </section>
+      </section>
+      <footer class="error-footer"><span>SECURE_BY_DESIGN</span><span>NICO//VERSE <b>·</b> 404 PROTOCOL</span></footer>
+    </div>
   </main>
 
   <div id="network-guard-modal" class="network-guard-modal" hidden role="alertdialog" aria-modal="true" aria-labelledby="net-guard-title" aria-describedby="net-guard-description">
@@ -54,8 +93,8 @@
         </svg>
       </div>
       <span class="net-alert-badge">[CONNECTION_SEVERED]</span>
-      <h2 id="net-guard-title">REDE INDISPONÍVEL // SYSTEM OFFLINE</h2>
-      <p id="net-guard-description">O portfólio NicoVerse requer uma conexão ativa com a internet para sincronizar módulos de dados e validar regras de segurança.</p>
+      <h2 id="net-guard-title" data-i18n="networkTitle">REDE INDISPONÍVEL // SYSTEM OFFLINE</h2>
+      <p id="net-guard-description" data-i18n="networkDescription">O portfólio NicoVerse requer uma conexão ativa com a internet para sincronizar módulos de dados e validar regras de segurança.</p>
       <div class="net-status-box" aria-live="assertive">
         <span>STATUS: <strong id="net-status-label" class="offline-text">DISCONNECTED</strong></span>
         <span id="net-reconnect-label" class="ping-loader">Aguardando reconexão...</span>
